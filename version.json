@@ -1,41 +1,41 @@
 {
-  "version": "2.60.48",
-  "code": 541,
+  "version": "2.60.49",
+  "code": 542,
   "notes": "24.11 вечер (№60): кнопки «Отправить отчёт» при недоступной сети больше не теряют отчёт: он сохраняется файлом (srpski-*-report-дата.txt в папке загрузок, в APK — в «Загрузки»), и сообщение называет имя файла — отчёт можно переслать вручную. Работает во всех шести местах отправки (пакеты, курс, настройки, безопасный режим, предохранитель старта, установка урока). Причина жалобы: реле Telegram заблокировано в РФ без VPN — сетевая отправка не проходит.",
   "updatedAt": "2026-11-24T02:27:04+00:00",
-  "apkVersion": "2.60.48",
-  "apkCode": 541,
-  "apkTag": "apk-v2.60.48",
+  "apkVersion": "2.60.49",
+  "apkCode": 542,
+  "apkTag": "apk-v2.60.49",
   "apk": {
-    "version": "2.60.48",
-    "code": 541,
-    "tag": "apk-v2.60.48",
+    "version": "2.60.49",
+    "code": 542,
+    "tag": "apk-v2.60.49",
     "full": {
       "name": "srpski-od-nule.apk",
-      "sha256": "d989ec8b94d946d6a923f12de56e571f7b460f8b487061fbaf24b8da0734eb3c",
-      "size": 281304494
+      "sha256": "d3f4389a0fd942d292ea95aa09a516c760e457e518f9a08750c730b3bc8c9d0f",
+      "size": 281304598
     },
     "core": {
       "name": "srpski-od-nule-core.apk",
-      "sha256": "2535b8155a7c38dceac56e62af6ca664f9404383c0dc98b029c2373660935c53",
-      "size": 3968067
+      "sha256": "e4cba37a1e0ead97c4febde73668a98600fe6401cebddd53fa15deb6a9631011",
+      "size": 3968175
     },
-    "sig": "jiOwbmmev33IkP/mB0J5xBS4cKW81jpXMKp2o+v86LOWq/k4Bk3fReIGqUYcpZmEOB/jMHjVneqPbDeiyp09DA=="
+    "sig": "qtBMds47/xyHnfpz3aA/+pLzNOjBtoHqN/5Wyu9NmyCGVupg4YISZCR1W9wF0A2B6ScVd/Y844KWgg3MDP6zAw=="
   },
   "apkCore": "srpski-od-nule-core.apk",
   "hotBundle": {
     "enabled": true,
-    "version": "2.60.48",
-    "code": 541,
-    "sha256": "f698ce8c9886d8d86ec0e60c072de32fd918d12b48712e36c5653a45ff1dc306",
-    "size": 8626753,
+    "version": "2.60.49",
+    "code": 542,
+    "sha256": "7a0d2e3f768a93569c0df9daf4b5d720e8979a6fd7318a75eb06590dc3179e05",
+    "size": 8626866,
     "files": 99,
-    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-541.zip",
+    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-542.zip",
     "minApkCode": 459,
-    "sig": "vLzU36INvavZ59Ljtx0tRTaZbUB8P6dN9p/G4boEUsmD9FAhlnLyDY3eTJoVDh9xweeeWFFfyFIf266ggiePDg=="
+    "sig": "pexvWKUGGcija6nx/gjNKKzQvgtGKGPC2a+RxbqfwEqvI/+i7NkNKsI8AqX73/Wpq5l8vQ3fi0YqYA6ecQjoCg=="
   },
   "layers": {
     "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
-    "sha256": "09d7eb026e385da51af8edc64bcb54ff0fc4117ec0acac08ed6a1ec3b8d45e84"
+    "sha256": "2e656d0ee84f4e28425720dc0eca0228f4476292dc70b1f9d755aa366b45f57d"
   }
 }
