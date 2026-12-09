@@ -1,13 +1,13 @@
 {
   "enabled": true,
-  "version": "2.60.53",
-  "code": 546,
-  "sha256": "32f3864e90af92be8b7b6e75f4144267e5ca3ac86c12d6a27a7ac7fe69449f80",
-  "size": 8627488,
+  "version": "2.60.54",
+  "code": 547,
+  "sha256": "542b596c1e799114b71cbb0368c366759d36d8acc9e8d0b9e07baeb7386dfec4",
+  "size": 8631915,
   "files": 99,
-  "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-546.zip",
+  "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-547.zip",
   "minApkCode": 459,
-  "sig": "5c3PbRTTRXMTrJHetECseAd2piGRNeDmYVhymqeZjEIhNuaPgsW181p4298ZO1EK92ZiL/VEM9EQ7zB3gFVyAA==",
+  "sig": "xl6q/gkKF7oXXDuuWBseCHcX6x9hZSoE/BRmoCagJGjmWANKKa7GYqdMPJsbO5izraprceHk4kZwSVddtfknBQ==",
   "nativeHash": "41efc71d86f92ce1645ffe1d86961a0a84fdc8cdfb1e48ad0bd15c982448a544",
   "hashes": {
     "539": "41efc71d86f92ce1645ffe1d86961a0a84fdc8cdfb1e48ad0bd15c982448a544",
@@ -44,6 +44,7 @@
     "543": "41efc71d86f92ce1645ffe1d86961a0a84fdc8cdfb1e48ad0bd15c982448a544",
     "544": "41efc71d86f92ce1645ffe1d86961a0a84fdc8cdfb1e48ad0bd15c982448a544",
     "545": "41efc71d86f92ce1645ffe1d86961a0a84fdc8cdfb1e48ad0bd15c982448a544",
-    "546": "41efc71d86f92ce1645ffe1d86961a0a84fdc8cdfb1e48ad0bd15c982448a544"
+    "546": "41efc71d86f92ce1645ffe1d86961a0a84fdc8cdfb1e48ad0bd15c982448a544",
+    "547": "41efc71d86f92ce1645ffe1d86961a0a84fdc8cdfb1e48ad0bd15c982448a544"
   }
 }
