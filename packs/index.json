@@ -1,6 +1,6 @@
 {
  "indexVersion": 2,
- "generatedAt": "2026-11-25T03:31:28+00:00",
+ "generatedAt": "2026-12-09T05:25:52+00:00",
  "pairs": [
   {
    "native": "ru",
@@ -291,6 +291,16 @@
        "sha256": "3f4bafac00c30c8e8bedb2f0cdd14fcd270bb6dd8d3bb3bdcd18f6cee14bdfc8"
       },
       {
+       "from": "1.0.5",
+       "to": "1.0.8",
+       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.5-to-1.0.8.delta.zip",
+       "mirrors": [
+        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.5-to-1.0.8.delta.zip"
+       ],
+       "size": 18257,
+       "sha256": "edf88194178cc14ee3b8fc6670b06113ac26e4a05027f0c7acda99cf6b775f7d"
+      },
+      {
        "from": "1.0.6",
        "to": "1.0.8",
        "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.6-to-1.0.8.delta.zip",
@@ -488,6 +498,16 @@
        ],
        "size": 160850,
        "sha256": "b9678b6a8aacaf012d777a62d3f7e400211d25614424bd730eaf8358a48b37ba"
+      },
+      {
+       "from": "1.0.5",
+       "to": "1.0.7",
+       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.5-to-1.0.7.delta.zip",
+       "mirrors": [
+        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.5-to-1.0.7.delta.zip"
+       ],
+       "size": 12542,
+       "sha256": "b9727f0e17c7a49def3cea40aa6eb78194bfdbf07e4b12ab41ae356e5f77e335"
       },
       {
        "from": "1.0.6",
@@ -707,6 +727,26 @@
        ],
        "size": 403955,
        "sha256": "23ef3e531ecc3c55c8a778c3276230a7cc48571fd8f33820089a0137af742c93"
+      },
+      {
+       "from": "1.0.2",
+       "to": "1.0.4",
+       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.2-to-1.0.4.delta.zip",
+       "mirrors": [
+        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.2-to-1.0.4.delta.zip"
+       ],
+       "size": 382973,
+       "sha256": "5148ce40f6c8bc2efef083be78b2254b1b985d053296988237fb6b104b8fa78e"
+      },
+      {
+       "from": "1.0.3",
+       "to": "1.0.4",
+       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.3-to-1.0.4.delta.zip",
+       "mirrors": [
+        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.3-to-1.0.4.delta.zip"
+       ],
+       "size": 11483,
+       "sha256": "4a61fc648337856d6c6329e0442309abf164989b5f9881d718a269a30b3a698e"
       }
      ],
      "sig": "WiBRyRI/UMZ4NfOySvqNmCRERboBov72CoxhzSPfijWUg5rlVPI9Leqqq+rpFTYJ+1fo+Z7RHg3ZVSIJO1BJDA=="
