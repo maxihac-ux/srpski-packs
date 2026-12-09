@@ -301,7 +301,7 @@
               "sha256": "445c7d8e2acbafa08d4f060b52b0ad7279d469a548f3db45d10ce0b9e94da4a4"
             }
           ],
-          "sig": "LvMgQQD9Uw8a15oID8Yk6vQ903VN1c3Y484UY1DmFBABF7Ve6q6L/xPpcENdMI0SylQyUE2eRR27pCDqBb4bDg=="
+          "sig": "ttsZ6j+3VVhezhq3LSO8C/3WGA6TvbbTh8LxDu/b+GKbTwpoPKHhZBG7umgV31zRqbTOZk10ssd+zt/0dUjQDQ=="
         },
         {
           "id": "sr-ru-a1-audio-m",
@@ -358,7 +358,6 @@
               "sha256": "fce5667a863a0f9a395d1ac3376cd7ede31ae5484dd3386ccba452effa8bad8e"
             }
           ],
-          "sig": "7bviTZKSTX6Lb5ZAVjcsw+WPEpdll5W7PvjRha0lL52bnSlvxDwuFF2bXSnS9lAQdsRQFKt+fOBSrK6u/NhwCA==",
           "changelog": {
             "ru": [
               "Перезапись w005_ex («је» без залипающей паузы — разбивка с кроссфейдом 30 мс) и w1101_ex («Вода из чесме је чиста» — слитная клитика «чесмеје») по вердиктам владельца"
@@ -366,7 +365,8 @@
             "en": [
               "Re-recorded w005_ex (“je” gap fixed via 30 ms crossfade split) and w1101_ex (merged clitic “česmeje”) per owner verdicts"
             ]
-          }
+          },
+          "sig": "kO8zuRqaFcRKA4HkP8t1FQl91fmkW1+JutkqgunGB2JPiJO3i+wq3cSEXtCfQdz5/Pmt57kue2wOF1XXsTuABw=="
         },
         {
           "id": "sr-ru-a2-audio-f",
@@ -1046,5 +1046,5 @@
       "sig": "WB8oZiAzOTRwIGVwN2mkWzVxRzKuoq6/5EnzkjHPVfL5bpkYD4hxef10lXhh98rqTpoMDvFta+lmJGZbmGCmBw=="
     }
   ],
-  "sig": "Cc7gK0uv/128rl/p9JuQZ/9RxBYwlnWk/Zl7pSojc2rx6x9RKrGdLtcnYxXjMVxw/CpKHVgRn9RuuRlrKCn1Aw=="
+  "sig": "zydptsAM3amQSpjFkM2fY25aOehUAmc+HHHTOGZsod78r+aPGYYUNqv/UyM9KlBbofa3GtT22Fvqfp3vEoMgDw=="
 }
