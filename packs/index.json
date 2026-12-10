@@ -251,11 +251,11 @@
           "requires": [
             "sr-ru-a1"
           ],
-          "size": 8252095,
-          "sha256": "ba3dfe5da14fb8d1264bea4f26c7e61af0d04c3dc690ef6011d2bea483d3306d",
-          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-f-1.0.9.zip",
+          "size": 8850827,
+          "sha256": "9efc901c6ac6178ec1407ee63408a536fe112020a833291ede57ed96a6bb68e8",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3-storefix/sr-ru-a1-audio-f-1.0.9.zip",
           "channel": "stable",
-          "notes": "W1101: перезапись примеров по вердиктам владельца (гейт v3, пауза ≤0,09 с)",
+          "notes": "W1101 storefix: тот же контент озвучки (w005_ex/w1101_ex), zip пересобран STORE — DEFLATE-упаковка отвергалась ядром при установке",
           "mirrors": [
             "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.9.zip"
           ],
@@ -316,11 +316,11 @@
           "requires": [
             "sr-ru-a1"
           ],
-          "size": 7931310,
-          "sha256": "b8e4fc576ca1fc6d8d804f7e125dea72d014eb6c91ea1be657da8e2a8e10d1e3",
-          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-m-1.0.8.zip",
+          "size": 8512170,
+          "sha256": "a94f2d80ec5d9359098f6daa5894ef4e005373df85ac123205607782b7260702",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3-storefix/sr-ru-a1-audio-m-1.0.8.zip",
           "channel": "stable",
-          "notes": "W1101: перезапись примеров по вердиктам владельца (гейт v3, пауза ≤0,09 с)",
+          "notes": "W1101 storefix: тот же контент озвучки (w005_ex/w1101_ex), zip пересобран STORE — DEFLATE-упаковка отвергалась ядром при установке",
           "mirrors": [
             "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.8.zip"
           ],
