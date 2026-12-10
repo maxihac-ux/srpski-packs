@@ -301,7 +301,7 @@
               "sha256": "445c7d8e2acbafa08d4f060b52b0ad7279d469a548f3db45d10ce0b9e94da4a4"
             }
           ],
-          "sig": "ttsZ6j+3VVhezhq3LSO8C/3WGA6TvbbTh8LxDu/b+GKbTwpoPKHhZBG7umgV31zRqbTOZk10ssd+zt/0dUjQDQ=="
+          "sig": "JmXLRZge0ZEIZOI7BNg0VtarWRsqT0pXISqTY3AmSlMKqaeTyEhWQPwtEVoEFwNn8OYHfzMEvfoOwD+o28QZCg=="
         },
         {
           "id": "sr-ru-a1-audio-m",
@@ -366,7 +366,7 @@
               "Re-recorded w005_ex (“je” gap fixed via 30 ms crossfade split) and w1101_ex (merged clitic “česmeje”) per owner verdicts"
             ]
           },
-          "sig": "kO8zuRqaFcRKA4HkP8t1FQl91fmkW1+JutkqgunGB2JPiJO3i+wq3cSEXtCfQdz5/Pmt57kue2wOF1XXsTuABw=="
+          "sig": "suAG3Se5yC60aPugzG1qQIdkkDVe35jteRBIBtgJkeUnicNES3Ako7odYvK2DZU5Cp18XgImLs4ipQdSPdFZDQ=="
         },
         {
           "id": "sr-ru-a2-audio-f",
@@ -1046,5 +1046,5 @@
       "sig": "WB8oZiAzOTRwIGVwN2mkWzVxRzKuoq6/5EnzkjHPVfL5bpkYD4hxef10lXhh98rqTpoMDvFta+lmJGZbmGCmBw=="
     }
   ],
-  "sig": "zydptsAM3amQSpjFkM2fY25aOehUAmc+HHHTOGZsod78r+aPGYYUNqv/UyM9KlBbofa3GtT22Fvqfp3vEoMgDw=="
+  "sig": "oS9XcXvWu1GiDIcUNznWEWW+o+bfrI72CZxPCHrrTiiRqAhDB6v90EqtOWvbscwX0McYtb1ibopaQTfai8L2BQ=="
 }
