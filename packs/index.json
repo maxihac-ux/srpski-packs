@@ -245,19 +245,19 @@
           "target": "sr",
           "voice": "f",
           "title": "Сербский — уровень A1 · озвучка, женский голос",
-          "version": "1.0.9",
+          "version": "1.0.10",
           "requiresCoreApi": 1,
           "level": "A1",
           "requires": [
             "sr-ru-a1"
           ],
-          "size": 8850827,
-          "sha256": "9efc901c6ac6178ec1407ee63408a536fe112020a833291ede57ed96a6bb68e8",
-          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3-storefix/sr-ru-a1-audio-f-1.0.9.zip",
+          "size": 8849775,
+          "sha256": "f59c0e4811e834decb74240f8d48ef82a479a8cf63b39621a3cc3b27af6454bf",
+          "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.10.zip",
           "channel": "stable",
-          "notes": "W1101 storefix: тот же контент озвучки (w005_ex/w1101_ex), zip пересобран STORE — DEFLATE-упаковка отвергалась ядром при установке",
+          "notes": "w780_ex: принят №12 очереди 6 (без точки «Овај чај је сувише слатак»)",
           "mirrors": [
-            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.9.zip"
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.10.zip"
           ],
           "changelog": {
             "ru": [
@@ -267,38 +267,18 @@
               "Re-recorded w005_ex (no extra punctuation + 10 % slower) per owner verdict"
             ]
           },
-          "filesManifestUrl": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.9.files.json",
-          "filesManifestSha256": "734ead204ff1b1ee9d8cbe1b3005539d25d7c4c95ca31ed4c860d1a199106564",
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.10.files.json",
+          "filesManifestSha256": "20e141ae45219d0a6cedd42f4658d808f85312d6b27f60a387d5b180e4dc75df",
           "deltas": [
             {
-              "from": "1.0.6",
-              "to": "1.0.9",
-              "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-f-1.0.6-to-1.0.9.delta.zip",
+              "from": "1.0.9",
+              "to": "1.0.10",
+              "size": 6459,
+              "sha256": "2c590b42cc16786427629209271a424f88c03b9488b947c871944f8ee4ecc7b2",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.9-to-1.0.10.delta.zip",
               "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.6-to-1.0.9.delta.zip"
-              ],
-              "size": 20987,
-              "sha256": "f1b59e31e33477fb3cadc5527b3c93bfe81b1ac4d680bbc992975afa0001192f"
-            },
-            {
-              "from": "1.0.7",
-              "to": "1.0.9",
-              "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-f-1.0.7-to-1.0.9.delta.zip",
-              "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.7-to-1.0.9.delta.zip"
-              ],
-              "size": 12210,
-              "sha256": "db05a1297cd616981f87eb6198f83ba7a06795c4565daa3514c6e55e92a00a8a"
-            },
-            {
-              "from": "1.0.8",
-              "to": "1.0.9",
-              "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-f-1.0.8-to-1.0.9.delta.zip",
-              "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.8-to-1.0.9.delta.zip"
-              ],
-              "size": 8882,
-              "sha256": "445c7d8e2acbafa08d4f060b52b0ad7279d469a548f3db45d10ce0b9e94da4a4"
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.9-to-1.0.10.delta.zip"
+              ]
             }
           ],
           "sig": "JmXLRZge0ZEIZOI7BNg0VtarWRsqT0pXISqTY3AmSlMKqaeTyEhWQPwtEVoEFwNn8OYHfzMEvfoOwD+o28QZCg=="
@@ -452,19 +432,19 @@
           "target": "sr",
           "voice": "m",
           "title": "Сербский — уровень A2 · озвучка, мужской голос",
-          "version": "1.0.7",
+          "version": "1.0.8",
           "requiresCoreApi": 1,
           "level": "A2",
           "requires": [
             "sr-ru-a2"
           ],
-          "size": 16292257,
-          "sha256": "6390c9c3f97ba0339960ab070fb90b1ca9c08ceff80cbed5c1dd5bc75efc2fb7",
-          "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.7.zip",
+          "size": 16290688,
+          "sha256": "d39815646d64ba22da211ca0b8c99a3e70d3895ea2ee8e972a845d6c182817ed",
+          "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.8.zip",
           "channel": "stable",
-          "notes": "№62 (аудио, итерации 1–2): переозвучены w348_ex (−5%) и w381_ex (−5%) — вердикты владельца; URL перенесён с релиз-ассета на raw main (как у остальных аудио-паков)",
+          "notes": "w393_ex: принят №07 очереди 6 (слитная клитика «Пртљагје тежак.», −5%)",
           "mirrors": [
-            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.7.zip"
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.8.zip"
           ],
           "changelog": {
             "ru": [
@@ -474,38 +454,18 @@
               "№40 party A: voice “ukljuciti” (w967) — gate v3 synthesis (sim 1.0)"
             ]
           },
-          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.7.files.json",
-          "filesManifestSha256": "675fe625752236fd98bbaaf3a604829bb2767135363ed78b75bfa088fcaffa37",
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.8.files.json",
+          "filesManifestSha256": "908ab7be04459c3e96f22fa19230f62605f7031f27eb4ef6ee920ffc5000d609",
           "deltas": [
             {
-              "from": "1.0.4",
-              "to": "1.0.7",
-              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.4-to-1.0.7.delta.zip",
+              "from": "1.0.7",
+              "to": "1.0.8",
+              "size": 4401,
+              "sha256": "92a0c9eb70a91f792a67f1c68e1ece88f4460d1bcc27120fe91dbf174313752c",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.7-to-1.0.8.delta.zip",
               "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.4-to-1.0.7.delta.zip"
-              ],
-              "size": 160850,
-              "sha256": "b9678b6a8aacaf012d777a62d3f7e400211d25614424bd730eaf8358a48b37ba"
-            },
-            {
-              "from": "1.0.5",
-              "to": "1.0.7",
-              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.5-to-1.0.7.delta.zip",
-              "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.5-to-1.0.7.delta.zip"
-              ],
-              "size": 12542,
-              "sha256": "b9727f0e17c7a49def3cea40aa6eb78194bfdbf07e4b12ab41ae356e5f77e335"
-            },
-            {
-              "from": "1.0.6",
-              "to": "1.0.7",
-              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.6-to-1.0.7.delta.zip",
-              "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.6-to-1.0.7.delta.zip"
-              ],
-              "size": 7483,
-              "sha256": "0295317257c48a1cfb5e05f263394cac8e96742e4d5bbe4027d97e95a152558b"
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.7-to-1.0.8.delta.zip"
+              ]
             }
           ],
           "sig": "OMtGmGf/unh8srTBchEwITaoGzcrMesbYblo7h7kZhTn3p7BWKdD+FVGjVCJ2fwxTExLtqs5mrJbj4DeHA8aCw=="
