@@ -1,6 +1,6 @@
 {
-  "version": "2.60.56",
-  "code": 549,
+  "version": "2.60.55",
+  "code": 548,
   "notes": "24.11 вечер (№60): кнопки «Отправить отчёт» при недоступной сети больше не теряют отчёт: он сохраняется файлом (srpski-*-report-дата.txt в папке загрузок, в APK — в «Загрузки»), и сообщение называет имя файла — отчёт можно переслать вручную. Работает во всех шести местах отправки (пакеты, курс, настройки, безопасный режим, предохранитель старта, установка урока). Причина жалобы: реле Telegram заблокировано в РФ без VPN — сетевая отправка не проходит.",
   "updatedAt": "2026-11-24T02:27:04+00:00",
   "apkVersion": "2.60.56",
@@ -8,7 +8,7 @@
   "apkTag": "apk-v2.60.56",
   "apk": {
     "version": "2.60.56",
-    "code": 548,
+    "code": 549,
     "tag": "apk-v2.60.56",
     "full": {
       "name": "srpski-od-nule.apk",
@@ -19,23 +19,6 @@
       "name": "srpski-od-nule-core.apk",
       "sha256": "3c0f67925ec306094ecfe2c3aa9fb1f6661d4e3e238a402acbcfb4159d2c1117",
       "size": 3988842
-    },
-    "sig": "H/HDYK+4S9pSl9a68kZ7Egu9M+NGGh44GqNXxxeQZgWmrQWE43HCzpc3AyEEiVqioSJoHh62S1Ao/ifdLDTBCQ=="
-  },
-  "apkCore": "srpski-od-nule-core.apk",
-  "hotBundle": {
-    "enabled": true,
-    "version": "2.60.56",
-    "code": 549,
-    "sha256": "efed02a859ee35dd97d9902d141c434928257fb590c8fc7e058e26b36e9d3d31",
-    "size": 8633107,
-    "files": 100,
-    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-549.zip",
-    "minApkCode": 459,
-    "sig": "e3x1vwbgQ8Ik7YGZTahz9p5CpX3cKW+NHCvI5X7TQcad5lsOfDBsmHMeruXBUnZvD19C11K70w3NCMh1lJzkBg=="
-  },
-  "layers": {
-    "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
-    "sha256": "3a20c7d576810664bca3150646e024ed35569f7fb880e57c89a24e4980c974f4"
+    }
   }
 }
