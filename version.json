@@ -33,5 +33,9 @@
     "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-551.zip",
     "minApkCode": 459,
     "sig": "39qns5Q9iXwx9RgXf1USn42B8t7KVKOcH+G4jD4CZI2/CEui37ZXWvgHkEDu8HA3eu+WNV9mtjyv3Dh8YeFFAw=="
+  },
+  "layers": {
+    "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
+    "sha256": "b650a7021f10cdf7a51161e86efe3a76ad4ccb234bf150060b955cc0c8e231fe"
   }
 }
