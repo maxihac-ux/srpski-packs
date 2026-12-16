@@ -1,1010 +1,1030 @@
 {
- "indexVersion": 2,
- "generatedAt": "2026-12-09T05:25:52+00:00",
- "pairs": [
-  {
-   "native": "ru",
-   "target": "sr",
-   "title": "Сербский с русского",
-   "packs": [
+  "indexVersion": 2,
+  "generatedAt": "2026-12-16T23:49:11+00:00",
+  "pairs": [
     {
-     "id": "sr-ru-base",
-     "kind": "base",
-     "native": "ru",
-     "target": "sr",
-     "title": "Сербский — база: алфавит, транслитерация, категории, озвучка азбуки",
-     "version": "2.1.5",
-     "requiresCoreApi": 1,
-     "size": 383346,
-     "sha256": "d65306d91fe9cdca3c5be1639fb6b30afc718a04cd0c45499f23ce0470869d56",
-     "channel": "stable",
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.4/sr-ru-base-2.1.5.zip",
-     "words": null,
-     "notes": "№55.3 (одобрено владельцем 23.11): audio/l_dzhe.ogg — одобренное мужское Џ (sha256 a4d5460d…cfcb). Женский слот и всё остальное — байт-в-байт от 2.1.4.",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.5.zip"
-     ],
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-base-2.1.5.files.json",
-     "filesManifestSha256": "316820444da6a5bea5d5b5e0e357a021456627c906408779a5667bbb0fe18f48",
-     "deltas": [
-      {
-       "from": "2.1.2",
-       "to": "2.1.5",
-       "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.4/sr-ru-base-2.1.2-to-2.1.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.2-to-2.1.5.delta.zip"
-       ],
-       "size": 31578,
-       "sha256": "202de137fffa2ccd942a531afe062f7855627878a2fede19f15b26b67454011d"
-      },
-      {
-       "from": "2.1.3",
-       "to": "2.1.5",
-       "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.4/sr-ru-base-2.1.3-to-2.1.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.3-to-2.1.5.delta.zip"
-       ],
-       "size": 7913,
-       "sha256": "383551979e3e713b9b8974bfa4cc10b4e9e836355aafe58c4335ba2723a6d2f1"
-      },
-      {
-       "from": "2.1.4",
-       "to": "2.1.5",
-       "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.4/sr-ru-base-2.1.4-to-2.1.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.4-to-2.1.5.delta.zip"
-       ],
-       "size": 5154,
-       "sha256": "c11e6e8da686a28b79c48ea62ae546b6937243f6554154ba0b4924ef3a98736f"
-      },
-      {
-       "from": "2.1.3",
-       "to": "2.1.4",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-base-2.1.3-to-2.1.4.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.3-to-2.1.4.delta.zip"
-       ],
-       "size": 3736,
-       "sha256": "7eb3349e86f5cbcd9a903c1467968362c61ab4dc42d854e2fe1a14db50f70ef0"
-      }
-     ],
-     "sig": "WtceKZP91YXf/UTxKggeg99FRPT+t2do9LhvwSefguBa681LPSKjW0cxJhzIVzMjvHit8lifq8xAdAbr7L3vAA=="
-    },
-    {
-     "id": "sr-ru-a1",
-     "kind": "level",
-     "native": "ru",
-     "target": "sr",
-     "level": "A1",
-     "requires": [
-      "sr-ru-base"
-     ],
-     "title": "Сербский — уровень A1",
-     "version": "2.0.12",
-     "requiresCoreApi": 1,
-     "size": 1393521,
-     "sha256": "e19359c84f4b47bd0ba7d657f750e22f6f5646dc969359cd399ef40cc2f8a1b5",
-     "channel": "stable",
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.6/sr-ru-a1-2.0.12.zip",
-     "words": 569,
-     "notes": "№61: фикс «Довиђења, видим се сутра!» → «видимо се» (w016 пример, qa×2); озвучка w016_ex пересинтезирована (edge_tts, тот же голос)",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.12.zip"
-     ],
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.12.files.json",
-     "filesManifestSha256": "90f14ed11b72bc31abe3e80ff2066e5cb99e28ddebed0b14df64fba54d5bd566",
-     "deltas": [
-      {
-       "from": "2.0.10",
-       "to": "2.0.12",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.10-to-2.0.12.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.10-to-2.0.12.delta.zip"
-       ],
-       "size": 1205201,
-       "sha256": "045bf1aae5b3ed077d3119f16d3c7d19c4d1a0a14eaf47fdafc7885972c27858"
-      }
-     ],
-     "sig": "Wq8B4HxcSHOTi54PnhAwcncy/fbI6Tda2Pml1gwEp5y4i/Yn88jsnWgPkfUIGILyWcU2cr6ziKy1OCdbuetYCg=="
-    },
-    {
-     "id": "sr-ru-a2",
-     "kind": "level",
-     "native": "ru",
-     "target": "sr",
-     "level": "A2",
-     "requires": [
-      "sr-ru-base"
-     ],
-     "title": "Сербский — уровень A2",
-     "version": "2.0.9",
-     "requiresCoreApi": 1,
-     "size": 1055118,
-     "sha256": "4425dc246eb7017ce24dedbe6cef60a996551034e08ad3034c1426b3f3b1d14a",
-     "channel": "stable",
-     "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-2.0.9.zip",
-     "words": 1355,
-     "notes": "№55.1 (одобрено владельцем 23.11): дистракторы квиза переписаны по парадигмам и шаблонам ошибок, «клеёные» формы убраны; каждый дистрактор — реальная форма из таблиц или типичная ошибка из шаблона (метка src в данных). Азбука/topics байт-в-байт. №64 (24.11): две реальных опечатки RU-глоссов исправлены и выпущены — w1160 «щёка» → «щека», w1902 «Заказали пицу на вечер.» → «Заказали пиццу на вечер.»; whitelist сужен («щёк»/«щек»/«пиц» сняты — маскировали опечатки). Выпуск 2.0.9",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-2.0.9.zip"
-     ],
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-2.0.9.files.json",
-     "filesManifestSha256": "af3c78d0f455f05a33f6baec9a771bfcdd356570eeaf2c1267f7540b9eace5e7",
-     "deltas": [
-      {
-       "from": "2.0.8",
-       "to": "2.0.9",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-2.0.8-to-2.0.9.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-2.0.8-to-2.0.9.delta.zip"
-       ],
-       "size": 808796,
-       "sha256": "5a718c1f56a8f56a4ac47bccfce37b9d714348017347ba56c5601ca5844dee16"
-      }
-     ],
-     "sig": "H0N45vAkqExmSjnEha1PYFiGS2mpPF2KU3Ih6HdTvYRDBjof0MRmJidcHRfXoR8aVMFF6DhLk1saO1N9hwR0Cw=="
-    },
-    {
-     "id": "sr-ru-b1",
-     "kind": "level",
-     "native": "ru",
-     "target": "sr",
-     "level": "B1",
-     "requires": [
-      "sr-ru-base"
-     ],
-     "title": "Сербский — уровень B1",
-     "version": "2.1.9",
-     "requiresCoreApi": 1,
-     "size": 892395,
-     "sha256": "ce9d6473425fe768fb55064ccb639b7f918c230ff67f0bcb5933f8a45207007a",
-     "channel": "stable",
-     "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-2.1.9.zip",
-     "words": 1075,
-     "notes": "№55.1 (одобрено владельцем 23.11): дистракторы квиза переписаны по парадигмам и шаблонам ошибок, «клеёные» формы убраны; каждый дистрактор — реальная форма из таблиц или типичная ошибка из шаблона (метка src в данных). Азбука/topics байт-в-байт. №63 (24.11): w2372 «Насherited» → «Наследственная болезнь редка.» (гейт latin_in_ru), выпуск 2.1.8 №68 (25.11, доводка аудита): w2777 «устье;河口» → «устье» (гейт foreign_script_in_ru, влив PR #4); пересборка из опубликованного 2.1.8 заменой РОВНО ОДНОГО файла content/words.json, verifyPack ok:true. Выпуск 2.1.9",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-2.1.9.zip"
-     ],
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-2.1.9.files.json",
-     "filesManifestSha256": "c07c3ab7359aa2b95897824f8d78d14206aafe10c592fe2e02385509edc08308",
-     "deltas": [
-      {
-       "from": "2.1.7",
-       "to": "2.1.8",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-2.1.7-to-2.1.8.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-2.1.7-to-2.1.8.delta.zip"
-       ],
-       "size": 690097,
-       "sha256": "e8cd5b5fe80be703ce33695760e3e75545875a0d11c61302b6e8b0479f1f1728"
-      },
-      {
-       "from": "2.1.8",
-       "to": "2.1.9",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-2.1.8-to-2.1.9.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-2.1.8-to-2.1.9.delta.zip"
-       ],
-       "size": 690090,
-       "sha256": "8da4f1b68c8312a58971a5a19ccfb2a4676997f987a90a2873a417dd366606db"
-      }
-     ],
-     "sig": "1VzsKz//wMFtqS0KKEcuM9thHoqsLITVoH+6vz1H5wuoBykjHUJxUs246TnXMAhKq/yIaU2jMTSbNN4i+2rsCA=="
-    },
-    {
-     "id": "sr-ru-b2",
-     "kind": "level",
-     "native": "ru",
-     "target": "sr",
-     "level": "B2",
-     "title": "Сербский — уровень B2",
-     "version": "2.0.7",
-     "requiresCoreApi": 1,
-     "requires": [
-      "sr-ru-base"
-     ],
-     "size": 1542496,
-     "sha256": "513a35a42f60dc6b1de9eb90b6a61958c39d07291a2bc6abbd069bdc65a63da2",
-     "channel": "stable",
-     "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-2.0.7.zip",
-     "words": 1993,
-     "notes": "№63 (24.11): исправлены и выпущены все три записи baseline №12 п.4.2 — w3397 «loose» → «свободный союз» (fc156b4c), w3944 «Профessor» → «Профессор» (fc156b4c), w4193 «最美的关系» → «самые красивые отношения» (№63; CJK гейт латиницы не ловил). Выпуск 2.0.6, RU-гейт зелёный №68 (25.11, доводка аудита): w3675#0 и w4094#0 — убраны иероглифы (гейт foreign_script_in_ru, влив PR #4); пересборка из опубликованного 2.0.6 заменой РОВНО ОДНОГО файла content/words.json, verifyPack ok:true. Выпуск 2.0.7",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-2.0.7.zip"
-     ],
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-2.0.7.files.json",
-     "filesManifestSha256": "33299dd1df6b8099cd846408113ba318bb59e9d6ea7221a617de9ee921bf67d7",
-     "deltas": [
-      {
-       "from": "2.0.5",
-       "to": "2.0.6",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-2.0.5-to-2.0.6.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-2.0.5-to-2.0.6.delta.zip"
-       ],
-       "size": 1320229,
-       "sha256": "bb75ca638e0c0fcb45de765a89907aaed10bb9af74d6684a06aa967c5eb41f16"
-      },
-      {
-       "from": "2.0.6",
-       "to": "2.0.7",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-2.0.6-to-2.0.7.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-2.0.6-to-2.0.7.delta.zip"
-       ],
-       "size": 1320241,
-       "sha256": "d59c2538d8fa11b079281c69d90d69ba543d3942871074e7ba0a06cec4b591e0"
-      }
-     ],
-     "sig": "PBX+2nyZaRRhMTIAzlx6RP8Ysl/7hAcxBnFTYi6oQqH/8ZaG0ThABhG5oe03Id68fL9E0+JHPziBAUe1D5ZMBw=="
-    },
-    {
-     "id": "sr-ru-a1-audio-f",
-     "kind": "audio",
-     "native": "ru",
-     "target": "sr",
-     "voice": "f",
-     "title": "Сербский — уровень A1 · озвучка, женский голос",
-     "version": "1.0.10",
-     "requiresCoreApi": 1,
-     "level": "A1",
-     "requires": [
-      "sr-ru-a1"
-     ],
-     "size": 8849775,
-     "sha256": "f59c0e4811e834decb74240f8d48ef82a479a8cf63b39621a3cc3b27af6454bf",
-     "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.10.zip",
-     "channel": "stable",
-     "notes": "w780_ex: принят №12 очереди 6 (без точки «Овај чај је сувише слатак»)",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.10.zip"
-     ],
-     "changelog": {
-      "ru": [
-       "Перезапись w005_ex (вариант без лишней пунктуации + замедление −10 %) по вердикту владельца"
+      "native": "ru",
+      "target": "sr",
+      "title": "Сербский с русского",
+      "packs": [
+        {
+          "id": "sr-ru-base",
+          "kind": "base",
+          "native": "ru",
+          "target": "sr",
+          "title": "Сербский — база: алфавит, транслитерация, категории, озвучка азбуки",
+          "version": "2.1.5",
+          "requiresCoreApi": 1,
+          "size": 383346,
+          "sha256": "d65306d91fe9cdca3c5be1639fb6b30afc718a04cd0c45499f23ce0470869d56",
+          "channel": "stable",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.4/sr-ru-base-2.1.5.zip",
+          "words": null,
+          "notes": "№55.3 (одобрено владельцем 23.11): audio/l_dzhe.ogg — одобренное мужское Џ (sha256 a4d5460d…cfcb). Женский слот и всё остальное — байт-в-байт от 2.1.4.",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.5.zip"
+          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-base-2.1.5.files.json",
+          "filesManifestSha256": "316820444da6a5bea5d5b5e0e357a021456627c906408779a5667bbb0fe18f48",
+          "deltas": [
+            {
+              "from": "2.1.2",
+              "to": "2.1.5",
+              "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.4/sr-ru-base-2.1.2-to-2.1.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.2-to-2.1.5.delta.zip"
+              ],
+              "size": 31578,
+              "sha256": "202de137fffa2ccd942a531afe062f7855627878a2fede19f15b26b67454011d"
+            },
+            {
+              "from": "2.1.3",
+              "to": "2.1.5",
+              "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.4/sr-ru-base-2.1.3-to-2.1.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.3-to-2.1.5.delta.zip"
+              ],
+              "size": 7913,
+              "sha256": "383551979e3e713b9b8974bfa4cc10b4e9e836355aafe58c4335ba2723a6d2f1"
+            },
+            {
+              "from": "2.1.4",
+              "to": "2.1.5",
+              "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.4/sr-ru-base-2.1.4-to-2.1.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.4-to-2.1.5.delta.zip"
+              ],
+              "size": 5154,
+              "sha256": "c11e6e8da686a28b79c48ea62ae546b6937243f6554154ba0b4924ef3a98736f"
+            },
+            {
+              "from": "2.1.3",
+              "to": "2.1.4",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-base-2.1.3-to-2.1.4.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-base-2.1.3-to-2.1.4.delta.zip"
+              ],
+              "size": 3736,
+              "sha256": "7eb3349e86f5cbcd9a903c1467968362c61ab4dc42d854e2fe1a14db50f70ef0"
+            }
+          ],
+          "sig": "WtceKZP91YXf/UTxKggeg99FRPT+t2do9LhvwSefguBa681LPSKjW0cxJhzIVzMjvHit8lifq8xAdAbr7L3vAA=="
+        },
+        {
+          "id": "sr-ru-a1",
+          "kind": "level",
+          "native": "ru",
+          "target": "sr",
+          "level": "A1",
+          "requires": [
+            "sr-ru-base"
+          ],
+          "title": "Сербский — уровень A1",
+          "version": "2.0.13",
+          "requiresCoreApi": 1,
+          "size": 1469566,
+          "sha256": "c57c17f5a6e022fa694062259ac9a187f51f536eb4e3248a4bc365c6a802fce7",
+          "channel": "stable",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.7/sr-ru-a1-2.0.13.zip",
+          "words": 569,
+          "notes": "2.60.61 (этап 3): content/tips.json — подсказки урока (schema tips/1, confirmed, 182): «Как использовать» / «Почему так», реплики Bazits, настройка «Подсказки»; остальные файлы — как в 2.0.12",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.13.zip"
+          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.13.files.json",
+          "filesManifestSha256": "9a51147af9c3911054efeffd1501b55ee57a4f8729e77fb10c78c5fe0ffff248",
+          "deltas": [
+            {
+              "from": "2.0.12",
+              "to": "2.0.13",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.12-to-2.0.13.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.12-to-2.0.13.delta.zip"
+              ],
+              "size": 77019,
+              "sha256": "116e71f01066b175f0205dc13f50c1bfd314aaf5d53ade95693889801c624ab6"
+            },
+            {
+              "from": "2.0.9",
+              "to": "2.0.13",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.9-to-2.0.13.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.9-to-2.0.13.delta.zip"
+              ],
+              "size": 721576,
+              "sha256": "35482c1c47bf5fe2c7d3a081859c0159844f8b945297c8b7c890f6e394decbfe"
+            }
+          ],
+          "sig": "Wq8B4HxcSHOTi54PnhAwcncy/fbI6Tda2Pml1gwEp5y4i/Yn88jsnWgPkfUIGILyWcU2cr6ziKy1OCdbuetYCg=="
+        },
+        {
+          "id": "sr-ru-a2",
+          "kind": "level",
+          "native": "ru",
+          "target": "sr",
+          "level": "A2",
+          "requires": [
+            "sr-ru-base"
+          ],
+          "title": "Сербский — уровень A2",
+          "version": "2.0.10",
+          "requiresCoreApi": 1,
+          "size": 1078608,
+          "sha256": "81fca7ec4ad09fa1d755ce12f4ac77fe9021b69acb5651968a47784ef2892c81",
+          "channel": "stable",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.7/sr-ru-a2-2.0.10.zip",
+          "words": 1355,
+          "notes": "2.60.61: переводы без сербских окончаний — гараж (w356), жираф (w1310), хобби (w1198, пример); уточнения grammar.json (gu01 «Ја ___ сутра», пояснения gc05/gu04)",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-2.0.10.zip"
+          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-2.0.10.files.json",
+          "filesManifestSha256": "b7d489bbf5c81f4b85a37e0d9eccd286765533b7320a4a1ad1c58928a0d084a5",
+          "deltas": [
+            {
+              "from": "2.0.9",
+              "to": "2.0.10",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-2.0.9-to-2.0.10.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-2.0.9-to-2.0.10.delta.zip"
+              ],
+              "size": 951217,
+              "sha256": "c9b66a0945591c6f131321e3fd63852d2336bdff8ef1b7c8483fa66cd5f53b83"
+            }
+          ],
+          "sig": "H0N45vAkqExmSjnEha1PYFiGS2mpPF2KU3Ih6HdTvYRDBjof0MRmJidcHRfXoR8aVMFF6DhLk1saO1N9hwR0Cw=="
+        },
+        {
+          "id": "sr-ru-b1",
+          "kind": "level",
+          "native": "ru",
+          "target": "sr",
+          "level": "B1",
+          "requires": [
+            "sr-ru-base"
+          ],
+          "title": "Сербский — уровень B1",
+          "version": "2.1.10",
+          "requiresCoreApi": 1,
+          "size": 892398,
+          "sha256": "d4deebf9aa2cf6f51e13f4f169416743f6aa8513fada924168a4527711ce56fc",
+          "channel": "stable",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.7/sr-ru-b1-2.1.10.zip",
+          "words": 1075,
+          "notes": "2.60.61: переводы без сербских окончаний — тариф (w2558), хобби (w640)",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-2.1.10.zip"
+          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-2.1.10.files.json",
+          "filesManifestSha256": "2f9cc7102fd03dc39c520d2d50e22b87694c38743310b89d8456c8b4eed443f7",
+          "deltas": [
+            {
+              "from": "2.1.9",
+              "to": "2.1.10",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-2.1.9-to-2.1.10.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-2.1.9-to-2.1.10.delta.zip"
+              ],
+              "size": 690094,
+              "sha256": "030c5cda2fbd346e0b7f1c0d863957e29b634873dd0fefacec66c16b55e77f12"
+            },
+            {
+              "from": "2.1.8",
+              "to": "2.1.10",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-2.1.8-to-2.1.10.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-2.1.8-to-2.1.10.delta.zip"
+              ],
+              "size": 690094,
+              "sha256": "954b608e93bb3d03b96950ce96c9a4b416df0e13dc43736df0825dd3dd5a42b4"
+            },
+            {
+              "from": "2.1.7",
+              "to": "2.1.10",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-2.1.7-to-2.1.10.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-2.1.7-to-2.1.10.delta.zip"
+              ],
+              "size": 690094,
+              "sha256": "f3e46467b55d65bd2625ac72b9c19b11adffa5ae7138adc98e891d73223a4022"
+            }
+          ],
+          "sig": "1VzsKz//wMFtqS0KKEcuM9thHoqsLITVoH+6vz1H5wuoBykjHUJxUs246TnXMAhKq/yIaU2jMTSbNN4i+2rsCA=="
+        },
+        {
+          "id": "sr-ru-b2",
+          "kind": "level",
+          "native": "ru",
+          "target": "sr",
+          "level": "B2",
+          "title": "Сербский — уровень B2",
+          "version": "2.0.7",
+          "requiresCoreApi": 1,
+          "requires": [
+            "sr-ru-base"
+          ],
+          "size": 1542496,
+          "sha256": "513a35a42f60dc6b1de9eb90b6a61958c39d07291a2bc6abbd069bdc65a63da2",
+          "channel": "stable",
+          "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-2.0.7.zip",
+          "words": 1993,
+          "notes": "№63 (24.11): исправлены и выпущены все три записи baseline №12 п.4.2 — w3397 «loose» → «свободный союз» (fc156b4c), w3944 «Профessor» → «Профессор» (fc156b4c), w4193 «最美的关系» → «самые красивые отношения» (№63; CJK гейт латиницы не ловил). Выпуск 2.0.6, RU-гейт зелёный №68 (25.11, доводка аудита): w3675#0 и w4094#0 — убраны иероглифы (гейт foreign_script_in_ru, влив PR #4); пересборка из опубликованного 2.0.6 заменой РОВНО ОДНОГО файла content/words.json, verifyPack ok:true. Выпуск 2.0.7",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-2.0.7.zip"
+          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-2.0.7.files.json",
+          "filesManifestSha256": "33299dd1df6b8099cd846408113ba318bb59e9d6ea7221a617de9ee921bf67d7",
+          "deltas": [
+            {
+              "from": "2.0.5",
+              "to": "2.0.6",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-2.0.5-to-2.0.6.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-2.0.5-to-2.0.6.delta.zip"
+              ],
+              "size": 1320229,
+              "sha256": "bb75ca638e0c0fcb45de765a89907aaed10bb9af74d6684a06aa967c5eb41f16"
+            },
+            {
+              "from": "2.0.6",
+              "to": "2.0.7",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-2.0.6-to-2.0.7.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-2.0.6-to-2.0.7.delta.zip"
+              ],
+              "size": 1320241,
+              "sha256": "d59c2538d8fa11b079281c69d90d69ba543d3942871074e7ba0a06cec4b591e0"
+            }
+          ],
+          "sig": "PBX+2nyZaRRhMTIAzlx6RP8Ysl/7hAcxBnFTYi6oQqH/8ZaG0ThABhG5oe03Id68fL9E0+JHPziBAUe1D5ZMBw=="
+        },
+        {
+          "id": "sr-ru-a1-audio-f",
+          "kind": "audio",
+          "native": "ru",
+          "target": "sr",
+          "voice": "f",
+          "title": "Сербский — уровень A1 · озвучка, женский голос",
+          "version": "1.0.10",
+          "requiresCoreApi": 1,
+          "level": "A1",
+          "requires": [
+            "sr-ru-a1"
+          ],
+          "size": 8849775,
+          "sha256": "f59c0e4811e834decb74240f8d48ef82a479a8cf63b39621a3cc3b27af6454bf",
+          "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.10.zip",
+          "channel": "stable",
+          "notes": "w780_ex: принят №12 очереди 6 (без точки «Овај чај је сувише слатак»)",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.10.zip"
+          ],
+          "changelog": {
+            "ru": [
+              "Перезапись w005_ex (вариант без лишней пунктуации + замедление −10 %) по вердикту владельца"
+            ],
+            "en": [
+              "Re-recorded w005_ex (no extra punctuation + 10 % slower) per owner verdict"
+            ]
+          },
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.10.files.json",
+          "filesManifestSha256": "20e141ae45219d0a6cedd42f4658d808f85312d6b27f60a387d5b180e4dc75df",
+          "deltas": [
+            {
+              "from": "1.0.9",
+              "to": "1.0.10",
+              "size": 6459,
+              "sha256": "2c590b42cc16786427629209271a424f88c03b9488b947c871944f8ee4ecc7b2",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.9-to-1.0.10.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.9-to-1.0.10.delta.zip"
+              ]
+            }
+          ],
+          "sig": "lC3ZDkU2BQjLlbGSEbOooY/WI7AXXZX9Ujxji4xOdmsdNjuW8DUrNJMcUw7P6PNlsoxDGMrlSJ1+wLMhTEDwCQ=="
+        },
+        {
+          "id": "sr-ru-a1-audio-m",
+          "kind": "audio",
+          "native": "ru",
+          "target": "sr",
+          "voice": "m",
+          "title": "Сербский — уровень A1 · озвучка, мужской голос",
+          "version": "1.0.8",
+          "requiresCoreApi": 1,
+          "level": "A1",
+          "requires": [
+            "sr-ru-a1"
+          ],
+          "size": 8512170,
+          "sha256": "a94f2d80ec5d9359098f6daa5894ef4e005373df85ac123205607782b7260702",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3-storefix/sr-ru-a1-audio-m-1.0.8.zip",
+          "channel": "stable",
+          "notes": "W1101 storefix: тот же контент озвучки (w005_ex/w1101_ex), zip пересобран STORE — DEFLATE-упаковка отвергалась ядром при установке",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.8.zip"
+          ],
+          "filesManifestUrl": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.8.files.json",
+          "filesManifestSha256": "5df5dfa25d39a97f0f146d4514586faa33793d3d1690f1b1ecd6eb0cb5ba8a1f",
+          "deltas": [
+            {
+              "from": "1.0.5",
+              "to": "1.0.8",
+              "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-m-1.0.5-to-1.0.8.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.5-to-1.0.8.delta.zip"
+              ],
+              "size": 44085,
+              "sha256": "1c1b6cedc9029c22904f4c344e3610af97207346c9db18aa562cedf15e8f73dd"
+            },
+            {
+              "from": "1.0.6",
+              "to": "1.0.8",
+              "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-m-1.0.6-to-1.0.8.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.6-to-1.0.8.delta.zip"
+              ],
+              "size": 35830,
+              "sha256": "74449c40fd4390b5d0e3bdf23a39832719206e2757a9d5ceb7fa07462e3126f0"
+            },
+            {
+              "from": "1.0.7",
+              "to": "1.0.8",
+              "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-m-1.0.7-to-1.0.8.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.7-to-1.0.8.delta.zip"
+              ],
+              "size": 14285,
+              "sha256": "fce5667a863a0f9a395d1ac3376cd7ede31ae5484dd3386ccba452effa8bad8e"
+            }
+          ],
+          "changelog": {
+            "ru": [
+              "Перезапись w005_ex («је» без залипающей паузы — разбивка с кроссфейдом 30 мс) и w1101_ex («Вода из чесме је чиста» — слитная клитика «чесмеје») по вердиктам владельца"
+            ],
+            "en": [
+              "Re-recorded w005_ex (“je” gap fixed via 30 ms crossfade split) and w1101_ex (merged clitic “česmeje”) per owner verdicts"
+            ]
+          },
+          "sig": "suAG3Se5yC60aPugzG1qQIdkkDVe35jteRBIBtgJkeUnicNES3Ako7odYvK2DZU5Cp18XgImLs4ipQdSPdFZDQ=="
+        },
+        {
+          "id": "sr-ru-a2-audio-f",
+          "kind": "audio",
+          "native": "ru",
+          "target": "sr",
+          "voice": "f",
+          "title": "Сербский — уровень A2 · озвучка, женский голос",
+          "version": "1.0.5",
+          "requiresCoreApi": 1,
+          "level": "A2",
+          "requires": [
+            "sr-ru-a2"
+          ],
+          "size": 16979610,
+          "sha256": "61e9d908f925f5090c994cd5ed69f8cb23c45649b85db781f236facb968c81ae",
+          "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.5.zip",
+          "channel": "stable",
+          "notes": "№39: гейт v3 — перезапись брака (замены в пакете: 1.0.5) · №45: zip пересобран STORE (прежний был DEFLATE — клиент отвергал)",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.5.zip"
+          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.5.files.json",
+          "filesManifestSha256": "104755dbbee53c566d6b63d84fbea32c263ee8d60bb2fd613c94d7e363678084",
+          "deltas": [
+            {
+              "from": "1.0.0",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.0-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.0-to-1.0.5.delta.zip"
+              ],
+              "size": 325878,
+              "sha256": "0327c4f468c2f82a5d91047d012c1106f5ffc43e1d238126f44be345aebfd4bb"
+            },
+            {
+              "from": "1.0.1",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.1-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.1-to-1.0.5.delta.zip"
+              ],
+              "size": 318978,
+              "sha256": "888490a69281a6f6145228ff4598de9f235300f353d0753314d05d3119eeeed5"
+            },
+            {
+              "from": "1.0.2",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.2-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.2-to-1.0.5.delta.zip"
+              ],
+              "size": 275115,
+              "sha256": "3c339a7b0b3879b4b4d0e20d8075db0dfcfd1501cc069543f0b126fcb1e394e9"
+            },
+            {
+              "from": "1.0.3",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.3-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.3-to-1.0.5.delta.zip"
+              ],
+              "size": 236012,
+              "sha256": "cf0f57643c578c75ebe8a6747d2d13496ebd9dd1bddc4a946207dc3225d5b212"
+            },
+            {
+              "from": "1.0.4",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.4-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.4-to-1.0.5.delta.zip"
+              ],
+              "size": 197612,
+              "sha256": "7c25672b428618c6896bd0133d9b72bc31f76ce5b5e0a935c4803f81bc7cbe32"
+            }
+          ],
+          "sig": "/NNbdfgIyUdGQQsIdLjebLdFHGLvCWdo2YoiTKOqzqGAiAo0DIimMJ7kE2kIucXl4CE7XlifRQEnNMQVT2btCQ=="
+        },
+        {
+          "id": "sr-ru-a2-audio-m",
+          "kind": "audio",
+          "native": "ru",
+          "target": "sr",
+          "voice": "m",
+          "title": "Сербский — уровень A2 · озвучка, мужской голос",
+          "version": "1.0.8",
+          "requiresCoreApi": 1,
+          "level": "A2",
+          "requires": [
+            "sr-ru-a2"
+          ],
+          "size": 16290688,
+          "sha256": "d39815646d64ba22da211ca0b8c99a3e70d3895ea2ee8e972a845d6c182817ed",
+          "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.8.zip",
+          "channel": "stable",
+          "notes": "w393_ex: принят №07 очереди 6 (слитная клитика «Пртљагје тежак.», −5%)",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.8.zip"
+          ],
+          "changelog": {
+            "ru": [
+              "№40 партия A: озвучка «укључити» (w967) — синтез гейтом v3 (sim 1.0)"
+            ],
+            "en": [
+              "№40 party A: voice “ukljuciti” (w967) — gate v3 synthesis (sim 1.0)"
+            ]
+          },
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.8.files.json",
+          "filesManifestSha256": "908ab7be04459c3e96f22fa19230f62605f7031f27eb4ef6ee920ffc5000d609",
+          "deltas": [
+            {
+              "from": "1.0.7",
+              "to": "1.0.8",
+              "size": 4401,
+              "sha256": "92a0c9eb70a91f792a67f1c68e1ece88f4460d1bcc27120fe91dbf174313752c",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.7-to-1.0.8.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.7-to-1.0.8.delta.zip"
+              ]
+            }
+          ],
+          "sig": "Mitzwmb30INM+awB4VE0xa0/pmaiieltr2zMvsyPrPMc0RW9svGCBXtmvlTO6fHkFTj3QxvtqDwUiaqP9UhrCA=="
+        },
+        {
+          "id": "sr-ru-b1-audio-f",
+          "kind": "audio",
+          "native": "ru",
+          "target": "sr",
+          "voice": "f",
+          "title": "Сербский — уровень B1 · озвучка, женский голос",
+          "version": "1.0.5",
+          "requiresCoreApi": 1,
+          "level": "B1",
+          "requires": [
+            "sr-ru-b1"
+          ],
+          "size": 27245363,
+          "sha256": "dd2730a364b6c5c6fdac485808e7991b9055a823e0f8a17aaf5ea14b3c8feea4",
+          "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.5.zip",
+          "channel": "stable",
+          "notes": "№39: гейт v3 — перезапись брака (замены в пакете: 1.0.5) · №45: zip пересобран STORE (прежний был DEFLATE — клиент отвергал)",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.5.zip"
+          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.5.files.json",
+          "filesManifestSha256": "89f182b0778d3efaab38a044575b46e106e05eb012e783611b62f39c33a8059d",
+          "deltas": [
+            {
+              "from": "1.0.0",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.0-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.0-to-1.0.5.delta.zip"
+              ],
+              "size": 305952,
+              "sha256": "71d70bcedc0ef6c87e56d6e92d518414496928767c03005ef2efff6b2090b7a7"
+            },
+            {
+              "from": "1.0.1",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.1-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.1-to-1.0.5.delta.zip"
+              ],
+              "size": 301388,
+              "sha256": "417d201a03fee982d0c903426ca0e4f95bc82a052e38450c03e48309b42412ae"
+            },
+            {
+              "from": "1.0.2",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.2-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.2-to-1.0.5.delta.zip"
+              ],
+              "size": 273617,
+              "sha256": "fcac4c8189f468953aecfbca27f8aaedf834d07717f5a258ae8b67dbd0e71a47"
+            },
+            {
+              "from": "1.0.3",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.3-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.3-to-1.0.5.delta.zip"
+              ],
+              "size": 206528,
+              "sha256": "bcea6289f74bde52f513e8f5011e4aaee4aa8843a18e9fdb919fea11096a28dc"
+            },
+            {
+              "from": "1.0.4",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.4-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.4-to-1.0.5.delta.zip"
+              ],
+              "size": 190503,
+              "sha256": "61cafd0525ab9ee7a94f93a54b7efe9989e4d60f5c56a0e7748975bfad833701"
+            }
+          ],
+          "sig": "NbQ/pCfntpiSLVePAVRIta4/t3QT7x+jO83+PJmDuGNz8mzLxlKMzApu9tip4aMUsylCi+xa4/j2i3za2351Dg=="
+        },
+        {
+          "id": "sr-ru-b1-audio-m",
+          "kind": "audio",
+          "native": "ru",
+          "target": "sr",
+          "voice": "m",
+          "title": "Сербский — уровень B1 · озвучка, мужской голос",
+          "version": "1.0.5",
+          "requiresCoreApi": 1,
+          "level": "B1",
+          "requires": [
+            "sr-ru-b1"
+          ],
+          "size": 26679482,
+          "sha256": "17e15c119d44ea28e852b5b08dd614bc78cde26f1a30a1da2ed455bdad584753",
+          "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.5.zip",
+          "channel": "stable",
+          "notes": "№39: гейт v3 — перезапись брака (замены в пакете: 1.0.5) · №45: zip пересобран STORE (прежний был DEFLATE — клиент отвергал)",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.5.zip"
+          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.5.files.json",
+          "filesManifestSha256": "672f69cb7df50e7bc42803c7dd30c71f793e88ed4c1b11fe1d11dd821b9ae210",
+          "deltas": [
+            {
+              "from": "1.0.0",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.0-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.0-to-1.0.5.delta.zip"
+              ],
+              "size": 177610,
+              "sha256": "716c800aa9d7fc313079c8164e8f72839c3abab2509248ac324c06278179a56a"
+            },
+            {
+              "from": "1.0.1",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.1-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.1-to-1.0.5.delta.zip"
+              ],
+              "size": 173294,
+              "sha256": "c6575796c4b8a862db5dad7941b433272796b8d1330fa0cf033deaab59ddb418"
+            },
+            {
+              "from": "1.0.2",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.2-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.2-to-1.0.5.delta.zip"
+              ],
+              "size": 148346,
+              "sha256": "68df99b03cec02189709900acc30b64a52329b07310a3cf0411e00a9c94ba70f"
+            },
+            {
+              "from": "1.0.3",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.3-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.3-to-1.0.5.delta.zip"
+              ],
+              "size": 77413,
+              "sha256": "a5048c2e32fb78e45a96dc297db4126d8e5dab4bb143609c283f846e30eeac0e"
+            },
+            {
+              "from": "1.0.4",
+              "to": "1.0.5",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.4-to-1.0.5.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.4-to-1.0.5.delta.zip"
+              ],
+              "size": 61214,
+              "sha256": "72943f848a342d0032ad8d22989109e6ff2155d8c34076bcda6fb987d9e7b9e0"
+            }
+          ],
+          "sig": "QpDlG9bOvhm0lAyrINPl/T0XDJfbyjAOMB5XUxiSN7LuPDkJ7o7MnkwQsjaCNjF37/34V+IRateBMlGZiczGDQ=="
+        },
+        {
+          "id": "sr-ru-b2-audio-f",
+          "kind": "audio",
+          "native": "ru",
+          "target": "sr",
+          "voice": "f",
+          "title": "Сербский — уровень B2 · озвучка, женский голос",
+          "version": "1.0.4",
+          "requiresCoreApi": 1,
+          "level": "B2",
+          "requires": [
+            "sr-ru-b2"
+          ],
+          "size": 54873910,
+          "sha256": "d7f077fc6ecc8c632c803de2d0c55cc30115af8578f7267785b1ef3968ec8c3a",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.2/sr-ru-b2-audio-f-1.0.4.zip",
+          "channel": "stable",
+          "notes": "№40 Партия A (защитные замены, страж 0 нарушений)",
+          "mirrors": [
+            "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.4.zip"
+          ],
+          "changelog": {
+            "ru": [
+              "№40 партия A: озвучка «гнежђење» (w4257) и «излечење» (w4624) — синтез гейтом v3 (0.737 / 0.842)"
+            ],
+            "en": [
+              "№40 party A: voices “gneždjenje” (w4257) and “izlečenje” (w4624) — gate v3 synthesis"
+            ]
+          },
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.4.files.json",
+          "filesManifestSha256": "115c80753a27ca75db8a81a4eaa8e66bc1fd0d721e5a43b01bb06ba004bfbd46",
+          "deltas": [
+            {
+              "from": "1.0.0",
+              "to": "1.0.4",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.0-to-1.0.4.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.0-to-1.0.4.delta.zip"
+              ],
+              "size": 506413,
+              "sha256": "174cf0c8273a49a0585e17d52a5f99ecd2c02343d15821f82290265e271607cc"
+            },
+            {
+              "from": "1.0.1",
+              "to": "1.0.4",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.1-to-1.0.4.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.1-to-1.0.4.delta.zip"
+              ],
+              "size": 403955,
+              "sha256": "23ef3e531ecc3c55c8a778c3276230a7cc48571fd8f33820089a0137af742c93"
+            },
+            {
+              "from": "1.0.2",
+              "to": "1.0.4",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.2-to-1.0.4.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.2-to-1.0.4.delta.zip"
+              ],
+              "size": 382973,
+              "sha256": "5148ce40f6c8bc2efef083be78b2254b1b985d053296988237fb6b104b8fa78e"
+            },
+            {
+              "from": "1.0.3",
+              "to": "1.0.4",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.3-to-1.0.4.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.3-to-1.0.4.delta.zip"
+              ],
+              "size": 11483,
+              "sha256": "4a61fc648337856d6c6329e0442309abf164989b5f9881d718a269a30b3a698e"
+            }
+          ],
+          "sig": "WiBRyRI/UMZ4NfOySvqNmCRERboBov72CoxhzSPfijWUg5rlVPI9Leqqq+rpFTYJ+1fo+Z7RHg3ZVSIJO1BJDA=="
+        },
+        {
+          "id": "sr-ru-b2-audio-m",
+          "kind": "audio",
+          "native": "ru",
+          "target": "sr",
+          "voice": "m",
+          "title": "Сербский — уровень B2 · озвучка, мужской голос",
+          "version": "1.0.2",
+          "requiresCoreApi": 1,
+          "level": "B2",
+          "requires": [
+            "sr-ru-b2"
+          ],
+          "size": 53673063,
+          "sha256": "617803e145d7529d1c49ea27c4b7f5f76f33c3fb2e9c20e028668c1b42cb425a",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.1.6/sr-ru-b2-audio-m-1.0.2.zip",
+          "channel": "stable",
+          "notes": "sr-ru-b2-audio-m-1.0.1.zip",
+          "mirrors": [
+            "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-m-1.0.2.zip"
+          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-m-1.0.2.files.json",
+          "filesManifestSha256": "3f80224b817b30e1a2bd852418daaa3f78463d64e635d7b678036d81cdcb6049",
+          "deltas": [
+            {
+              "from": "1.0.0",
+              "to": "1.0.2",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-m-1.0.0-to-1.0.2.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-m-1.0.0-to-1.0.2.delta.zip"
+              ],
+              "size": 151619,
+              "sha256": "8a0bd23dcf59f2d8996a5657abe63500e6730c66e930b1228e8d60e709f7c7c4"
+            },
+            {
+              "from": "1.0.1",
+              "to": "1.0.2",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-m-1.0.1-to-1.0.2.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-m-1.0.1-to-1.0.2.delta.zip"
+              ],
+              "size": 111183,
+              "sha256": "b4e42d303b57b0638388874b26fe3c94c8a81abeacad451bbbbeaa5388f5a661"
+            }
+          ],
+          "sig": "6f7QE6XX7w727+TCIX19+/iLE5BBiuexRRyX479li8vwrbtlKAbjlBa6ro3HdhOYkh1No8DKd8wFguYmUieeBg=="
+        },
+        {
+          "id": "sr-ru-qa-a2-1",
+          "kind": "extra",
+          "native": "ru",
+          "target": "sr",
+          "title": "Вопросы A2 · часть 1 (банк «Вопрос – ответ»)",
+          "version": "1.0.0",
+          "requiresCoreApi": 1,
+          "requires": [
+            "sr-ru-a2"
+          ],
+          "size": 62923,
+          "sha256": "e2eb50e06d3e32c9c901635abbe78ac1b7e3ef1e5013631150ab65646f9b6ea3",
+          "channel": "stable",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-extra-v1.0.0/sr-ru-qa-a2-1-1.0.0.zip",
+          "notes": "Этап 3c.2 (инструкция №8): тематический пак extra; замена легаси PKGDL",
+          "mirrors": [
+            "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-qa-a2-1-1.0.0.zip",
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-qa-a2-1-1.0.0.zip"
+          ],
+          "sig": "hNpMJI4ksq9Iz/pVI36zVFitGtw3nLWnOit42jGARoKJc90+5zbqXMW0t8EKvqfsWGJyh5oIhZtS5iRcMg6iBw=="
+        },
+        {
+          "id": "sr-ru-qa-b1-1",
+          "kind": "extra",
+          "native": "ru",
+          "target": "sr",
+          "title": "Вопросы B1 · часть 1 (банк «Вопрос – ответ»)",
+          "version": "1.0.0",
+          "requiresCoreApi": 1,
+          "requires": [
+            "sr-ru-b1"
+          ],
+          "size": 90767,
+          "sha256": "66ece1cfb3b736e19e855278db47efdb10fcd8c444a61ceb3abb996b5986c87f",
+          "channel": "stable",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-extra-v1.0.0/sr-ru-qa-b1-1-1.0.0.zip",
+          "notes": "Этап 3c.2 (инструкция №8): тематический пак extra; замена легаси PKGDL",
+          "mirrors": [
+            "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-qa-b1-1-1.0.0.zip",
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-qa-b1-1-1.0.0.zip"
+          ],
+          "sig": "wwGe/5kC2rp/gojlvPvrNiM82QYRmjrcn6nTvYDJ7BrNXV4OIS15kx0Ptc4abLovHR865tPqKidn68CxHWYqBw=="
+        },
+        {
+          "id": "sr-ru-asr-models",
+          "kind": "extra",
+          "native": "ru",
+          "target": "sr",
+          "title": "Модели встроенного распознавания речи (Whisper ONNX)",
+          "version": "1.0.0",
+          "requiresCoreApi": 1,
+          "requires": [],
+          "size": 95560133,
+          "sha256": "906dce357f95a81d9fda84082d1a8f909abce606d060888b49b4be69c651bd7f",
+          "channel": "stable",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-extra-v1.0.0/sr-ru-asr-models-1.0.0.zip",
+          "notes": "Этап 3c.2 (инструкция №8): тематический пак extra; замена легаси PKGDL",
+          "mirrors": [
+            "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-asr-models-1.0.0.zip"
+          ],
+          "sig": "x4b1rUXTSJ6AShiz3SItAjsYrfcSiO7fY8p4I9Dn6wyB8+6xrlJLPV/Vp3rxieTp5R2nghOBMxt3HIiXiySHBQ=="
+        }
       ],
-      "en": [
-       "Re-recorded w005_ex (no extra punctuation + 10 % slower) per owner verdict"
+      "bundles": [
+        {
+          "id": "sr-ru-a1",
+          "level": "A1",
+          "title": "Уровень A1",
+          "parts": [
+            "sr-ru-a1",
+            "sr-ru-a1-audio-m",
+            "sr-ru-a1-audio-f"
+          ],
+          "size": 18042387,
+          "version": "2.0.4",
+          "words": 569
+        },
+        {
+          "id": "sr-ru-a2",
+          "level": "A2",
+          "title": "Уровень A2",
+          "parts": [
+            "sr-ru-a2",
+            "sr-ru-a2-audio-m",
+            "sr-ru-a2-audio-f"
+          ],
+          "size": 34266701,
+          "version": "2.0.4",
+          "words": 1355
+        },
+        {
+          "id": "sr-ru-b1",
+          "level": "B1",
+          "title": "Уровень B1",
+          "parts": [
+            "sr-ru-b1",
+            "sr-ru-b1-audio-m",
+            "sr-ru-b1-audio-f"
+          ],
+          "size": 55018684,
+          "version": "2.1.4",
+          "words": 1075
+        },
+        {
+          "id": "sr-ru-b2",
+          "level": "B2",
+          "title": "Уровень B2",
+          "parts": [
+            "sr-ru-b2",
+            "sr-ru-b2-audio-m",
+            "sr-ru-b2-audio-f"
+          ],
+          "size": 110433639,
+          "version": "2.0.5",
+          "words": 1993
+        }
       ]
-     },
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.10.files.json",
-     "filesManifestSha256": "20e141ae45219d0a6cedd42f4658d808f85312d6b27f60a387d5b180e4dc75df",
-     "deltas": [
-      {
-       "from": "1.0.9",
-       "to": "1.0.10",
-       "size": 6459,
-       "sha256": "2c590b42cc16786427629209271a424f88c03b9488b947c871944f8ee4ecc7b2",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.9-to-1.0.10.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-f-1.0.9-to-1.0.10.delta.zip"
-       ]
-      }
-     ],
-     "sig": "lC3ZDkU2BQjLlbGSEbOooY/WI7AXXZX9Ujxji4xOdmsdNjuW8DUrNJMcUw7P6PNlsoxDGMrlSJ1+wLMhTEDwCQ=="
     },
     {
-     "id": "sr-ru-a1-audio-m",
-     "kind": "audio",
-     "native": "ru",
-     "target": "sr",
-     "voice": "m",
-     "title": "Сербский — уровень A1 · озвучка, мужской голос",
-     "version": "1.0.8",
-     "requiresCoreApi": 1,
-     "level": "A1",
-     "requires": [
-      "sr-ru-a1"
-     ],
-     "size": 8512170,
-     "sha256": "a94f2d80ec5d9359098f6daa5894ef4e005373df85ac123205607782b7260702",
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3-storefix/sr-ru-a1-audio-m-1.0.8.zip",
-     "channel": "stable",
-     "notes": "W1101 storefix: тот же контент озвучки (w005_ex/w1101_ex), zip пересобран STORE — DEFLATE-упаковка отвергалась ядром при установке",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.8.zip"
-     ],
-     "filesManifestUrl": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.8.files.json",
-     "filesManifestSha256": "5df5dfa25d39a97f0f146d4514586faa33793d3d1690f1b1ecd6eb0cb5ba8a1f",
-     "deltas": [
-      {
-       "from": "1.0.5",
-       "to": "1.0.8",
-       "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-m-1.0.5-to-1.0.8.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.5-to-1.0.8.delta.zip"
-       ],
-       "size": 44085,
-       "sha256": "1c1b6cedc9029c22904f4c344e3610af97207346c9db18aa562cedf15e8f73dd"
-      },
-      {
-       "from": "1.0.6",
-       "to": "1.0.8",
-       "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-m-1.0.6-to-1.0.8.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.6-to-1.0.8.delta.zip"
-       ],
-       "size": 35830,
-       "sha256": "74449c40fd4390b5d0e3bdf23a39832719206e2757a9d5ceb7fa07462e3126f0"
-      },
-      {
-       "from": "1.0.7",
-       "to": "1.0.8",
-       "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-ru-a1-audio-m-1.0.7-to-1.0.8.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-audio-m-1.0.7-to-1.0.8.delta.zip"
-       ],
-       "size": 14285,
-       "sha256": "fce5667a863a0f9a395d1ac3376cd7ede31ae5484dd3386ccba452effa8bad8e"
-      }
-     ],
-     "changelog": {
-      "ru": [
-       "Перезапись w005_ex («је» без залипающей паузы — разбивка с кроссфейдом 30 мс) и w1101_ex («Вода из чесме је чиста» — слитная клитика «чесмеје») по вердиктам владельца"
+      "native": "ru",
+      "target": "en",
+      "title": "Английский с русского",
+      "targetTitle": "Английский",
+      "packs": [
+        {
+          "id": "en-ru-base",
+          "kind": "base",
+          "native": "ru",
+          "target": "en",
+          "scripts": [
+            "latn"
+          ],
+          "defaultScript": "latn",
+          "title": "Английский — база: латиница, категории",
+          "version": "1.0.0",
+          "requiresCoreApi": 1,
+          "size": 948,
+          "sha256": "c73d5f37aae9ea184539b0e6b88ecba726751f36cadf1d67d6a65fc33befe671",
+          "channel": "beta",
+          "mirrors": [
+            "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/en-ru-base-1.0.0.zip",
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/en-ru-base-1.0.0.zip"
+          ],
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-en-ru-skeleton-v1.0.0/en-ru-base-1.0.0.zip",
+          "sig": "op7oCfwkmjAMFbRwkSMNUC75JD1YXo53HiNE3AGK+Y8yc7F1mmYCiYzpo7+Bziaeg7IC77xmQPur1VsNMF32DA=="
+        },
+        {
+          "id": "en-ru-a1",
+          "kind": "level",
+          "native": "ru",
+          "target": "en",
+          "level": "A1",
+          "scripts": [
+            "latn"
+          ],
+          "defaultScript": "latn",
+          "title": "Английский — уровень A1 (скелет)",
+          "version": "1.0.0",
+          "requiresCoreApi": 1,
+          "requires": [
+            "en-ru-base"
+          ],
+          "words": 50,
+          "size": 10234,
+          "sha256": "f8cd493fba9d9a36c4415727878fe6602c057b2d16c7563f3d351ce065965544",
+          "channel": "beta",
+          "mirrors": [
+            "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/en-ru-a1-1.0.0.zip",
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/en-ru-a1-1.0.0.zip"
+          ],
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-en-ru-skeleton-v1.0.0/en-ru-a1-1.0.0.zip",
+          "sig": "97LGUtXLXu4T3GVS3gGZOqL4WVNXZGM5Vqzp/Rnj/8ZIBnGCUV9Q+o2lF1/r6zIEwGcBaD2pYV0w/SYWUZp1BQ=="
+        }
       ],
-      "en": [
-       "Re-recorded w005_ex (“je” gap fixed via 30 ms crossfade split) and w1101_ex (merged clitic “česmeje”) per owner verdicts"
+      "bundles": [
+        {
+          "id": "en-ru-a1",
+          "level": "A1",
+          "title": "Уровень A1",
+          "parts": [
+            "en-ru-a1"
+          ],
+          "size": 10234,
+          "version": "1.0.0",
+          "words": 50
+        }
       ]
-     },
-     "sig": "suAG3Se5yC60aPugzG1qQIdkkDVe35jteRBIBtgJkeUnicNES3Ako7odYvK2DZU5Cp18XgImLs4ipQdSPdFZDQ=="
     },
     {
-     "id": "sr-ru-a2-audio-f",
-     "kind": "audio",
-     "native": "ru",
-     "target": "sr",
-     "voice": "f",
-     "title": "Сербский — уровень A2 · озвучка, женский голос",
-     "version": "1.0.5",
-     "requiresCoreApi": 1,
-     "level": "A2",
-     "requires": [
-      "sr-ru-a2"
-     ],
-     "size": 16979610,
-     "sha256": "61e9d908f925f5090c994cd5ed69f8cb23c45649b85db781f236facb968c81ae",
-     "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.5.zip",
-     "channel": "stable",
-     "notes": "№39: гейт v3 — перезапись брака (замены в пакете: 1.0.5) · №45: zip пересобран STORE (прежний был DEFLATE — клиент отвергал)",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.5.zip"
-     ],
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.5.files.json",
-     "filesManifestSha256": "104755dbbee53c566d6b63d84fbea32c263ee8d60bb2fd613c94d7e363678084",
-     "deltas": [
-      {
-       "from": "1.0.0",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.0-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.0-to-1.0.5.delta.zip"
-       ],
-       "size": 325878,
-       "sha256": "0327c4f468c2f82a5d91047d012c1106f5ffc43e1d238126f44be345aebfd4bb"
-      },
-      {
-       "from": "1.0.1",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.1-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.1-to-1.0.5.delta.zip"
-       ],
-       "size": 318978,
-       "sha256": "888490a69281a6f6145228ff4598de9f235300f353d0753314d05d3119eeeed5"
-      },
-      {
-       "from": "1.0.2",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.2-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.2-to-1.0.5.delta.zip"
-       ],
-       "size": 275115,
-       "sha256": "3c339a7b0b3879b4b4d0e20d8075db0dfcfd1501cc069543f0b126fcb1e394e9"
-      },
-      {
-       "from": "1.0.3",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.3-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.3-to-1.0.5.delta.zip"
-       ],
-       "size": 236012,
-       "sha256": "cf0f57643c578c75ebe8a6747d2d13496ebd9dd1bddc4a946207dc3225d5b212"
-      },
-      {
-       "from": "1.0.4",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-f-1.0.4-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-f-1.0.4-to-1.0.5.delta.zip"
-       ],
-       "size": 197612,
-       "sha256": "7c25672b428618c6896bd0133d9b72bc31f76ce5b5e0a935c4803f81bc7cbe32"
-      }
-     ],
-     "sig": "/NNbdfgIyUdGQQsIdLjebLdFHGLvCWdo2YoiTKOqzqGAiAo0DIimMJ7kE2kIucXl4CE7XlifRQEnNMQVT2btCQ=="
-    },
-    {
-     "id": "sr-ru-a2-audio-m",
-     "kind": "audio",
-     "native": "ru",
-     "target": "sr",
-     "voice": "m",
-     "title": "Сербский — уровень A2 · озвучка, мужской голос",
-     "version": "1.0.8",
-     "requiresCoreApi": 1,
-     "level": "A2",
-     "requires": [
-      "sr-ru-a2"
-     ],
-     "size": 16290688,
-     "sha256": "d39815646d64ba22da211ca0b8c99a3e70d3895ea2ee8e972a845d6c182817ed",
-     "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.8.zip",
-     "channel": "stable",
-     "notes": "w393_ex: принят №07 очереди 6 (слитная клитика «Пртљагје тежак.», −5%)",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.8.zip"
-     ],
-     "changelog": {
-      "ru": [
-       "№40 партия A: озвучка «укључити» (w967) — синтез гейтом v3 (sim 1.0)"
+      "native": "en",
+      "target": "sr",
+      "title": "Serbian from English",
+      "targetTitle": "Serbian",
+      "packs": [
+        {
+          "id": "sr-en-base",
+          "kind": "base",
+          "native": "en",
+          "target": "sr",
+          "title": "Serbian — starter: alphabet, transliteration, categories, alphabet audio",
+          "version": "1.0.1",
+          "requiresCoreApi": 1,
+          "size": 238607,
+          "sha256": "e1d9afb91c88de03804b04bb4923374db5ba2aa7eab17837300d0ca848e5d437",
+          "channel": "stable",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-en-base-1.0.1.zip",
+          "mirrors": [
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-en-base-1.0.1.zip"
+          ],
+          "notes": "№45 п.2: meta/categories.json — ключи = id тем (+en), фикс «Без темы»",
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-en-base-1.0.1.files.json",
+          "filesManifestSha256": "eb90688d258d6c9e08f3d6c93c8a6d6d37ed66a8484043e07707ec3bf07eb8cf",
+          "deltas": [
+            {
+              "from": "1.0.0",
+              "to": "1.0.1",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-en-base-1.0.0-to-1.0.1.delta.zip",
+              "mirrors": [
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-en-base-1.0.0-to-1.0.1.delta.zip"
+              ],
+              "size": 4297,
+              "sha256": "21dbc2188066d3c041a94250c6639a34b07d988760d34f54c8d71aa1cad1bf02"
+            }
+          ],
+          "sig": "z2T3agzd5sXQ72nxZYaiZZBWFWPfweNcGHb2kg+aqtD2opujXAlfBxo2osaSD0LIxcVYZ9807cMiQ/I5DswuDQ=="
+        }
       ],
-      "en": [
-       "№40 party A: voice “ukljuciti” (w967) — gate v3 synthesis (sim 1.0)"
+      "bundles": [
+        {
+          "id": "sr-en-base",
+          "level": "starter",
+          "title": "Starter pack",
+          "parts": [
+            "sr-en-base"
+          ],
+          "size": 237972,
+          "version": "1.0.0"
+        }
       ]
-     },
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.8.files.json",
-     "filesManifestSha256": "908ab7be04459c3e96f22fa19230f62605f7031f27eb4ef6ee920ffc5000d609",
-     "deltas": [
-      {
-       "from": "1.0.7",
-       "to": "1.0.8",
-       "size": 4401,
-       "sha256": "92a0c9eb70a91f792a67f1c68e1ece88f4460d1bcc27120fe91dbf174313752c",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.7-to-1.0.8.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a2-audio-m-1.0.7-to-1.0.8.delta.zip"
-       ]
-      }
-     ],
-     "sig": "Mitzwmb30INM+awB4VE0xa0/pmaiieltr2zMvsyPrPMc0RW9svGCBXtmvlTO6fHkFTj3QxvtqDwUiaqP9UhrCA=="
-    },
+    }
+  ],
+  "packs": [
     {
-     "id": "sr-ru-b1-audio-f",
-     "kind": "audio",
-     "native": "ru",
-     "target": "sr",
-     "voice": "f",
-     "title": "Сербский — уровень B1 · озвучка, женский голос",
-     "version": "1.0.5",
-     "requiresCoreApi": 1,
-     "level": "B1",
-     "requires": [
-      "sr-ru-b1"
-     ],
-     "size": 27245363,
-     "sha256": "dd2730a364b6c5c6fdac485808e7991b9055a823e0f8a17aaf5ea14b3c8feea4",
-     "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.5.zip",
-     "channel": "stable",
-     "notes": "№39: гейт v3 — перезапись брака (замены в пакете: 1.0.5) · №45: zip пересобран STORE (прежний был DEFLATE — клиент отвергал)",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.5.zip"
-     ],
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.5.files.json",
-     "filesManifestSha256": "89f182b0778d3efaab38a044575b46e106e05eb012e783611b62f39c33a8059d",
-     "deltas": [
-      {
-       "from": "1.0.0",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.0-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.0-to-1.0.5.delta.zip"
-       ],
-       "size": 305952,
-       "sha256": "71d70bcedc0ef6c87e56d6e92d518414496928767c03005ef2efff6b2090b7a7"
-      },
-      {
-       "from": "1.0.1",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.1-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.1-to-1.0.5.delta.zip"
-       ],
-       "size": 301388,
-       "sha256": "417d201a03fee982d0c903426ca0e4f95bc82a052e38450c03e48309b42412ae"
-      },
-      {
-       "from": "1.0.2",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.2-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.2-to-1.0.5.delta.zip"
-       ],
-       "size": 273617,
-       "sha256": "fcac4c8189f468953aecfbca27f8aaedf834d07717f5a258ae8b67dbd0e71a47"
-      },
-      {
-       "from": "1.0.3",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.3-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.3-to-1.0.5.delta.zip"
-       ],
-       "size": 206528,
-       "sha256": "bcea6289f74bde52f513e8f5011e4aaee4aa8843a18e9fdb919fea11096a28dc"
-      },
-      {
-       "from": "1.0.4",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-f-1.0.4-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-f-1.0.4-to-1.0.5.delta.zip"
-       ],
-       "size": 190503,
-       "sha256": "61cafd0525ab9ee7a94f93a54b7efe9989e4d60f5c56a0e7748975bfad833701"
-      }
-     ],
-     "sig": "NbQ/pCfntpiSLVePAVRIta4/t3QT7x+jO83+PJmDuGNz8mzLxlKMzApu9tip4aMUsylCi+xa4/j2i3za2351Dg=="
-    },
-    {
-     "id": "sr-ru-b1-audio-m",
-     "kind": "audio",
-     "native": "ru",
-     "target": "sr",
-     "voice": "m",
-     "title": "Сербский — уровень B1 · озвучка, мужской голос",
-     "version": "1.0.5",
-     "requiresCoreApi": 1,
-     "level": "B1",
-     "requires": [
-      "sr-ru-b1"
-     ],
-     "size": 26679482,
-     "sha256": "17e15c119d44ea28e852b5b08dd614bc78cde26f1a30a1da2ed455bdad584753",
-     "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.5.zip",
-     "channel": "stable",
-     "notes": "№39: гейт v3 — перезапись брака (замены в пакете: 1.0.5) · №45: zip пересобран STORE (прежний был DEFLATE — клиент отвергал)",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.5.zip"
-     ],
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.5.files.json",
-     "filesManifestSha256": "672f69cb7df50e7bc42803c7dd30c71f793e88ed4c1b11fe1d11dd821b9ae210",
-     "deltas": [
-      {
-       "from": "1.0.0",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.0-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.0-to-1.0.5.delta.zip"
-       ],
-       "size": 177610,
-       "sha256": "716c800aa9d7fc313079c8164e8f72839c3abab2509248ac324c06278179a56a"
-      },
-      {
-       "from": "1.0.1",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.1-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.1-to-1.0.5.delta.zip"
-       ],
-       "size": 173294,
-       "sha256": "c6575796c4b8a862db5dad7941b433272796b8d1330fa0cf033deaab59ddb418"
-      },
-      {
-       "from": "1.0.2",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.2-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.2-to-1.0.5.delta.zip"
-       ],
-       "size": 148346,
-       "sha256": "68df99b03cec02189709900acc30b64a52329b07310a3cf0411e00a9c94ba70f"
-      },
-      {
-       "from": "1.0.3",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.3-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.3-to-1.0.5.delta.zip"
-       ],
-       "size": 77413,
-       "sha256": "a5048c2e32fb78e45a96dc297db4126d8e5dab4bb143609c283f846e30eeac0e"
-      },
-      {
-       "from": "1.0.4",
-       "to": "1.0.5",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b1-audio-m-1.0.4-to-1.0.5.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b1-audio-m-1.0.4-to-1.0.5.delta.zip"
-       ],
-       "size": 61214,
-       "sha256": "72943f848a342d0032ad8d22989109e6ff2155d8c34076bcda6fb987d9e7b9e0"
-      }
-     ],
-     "sig": "QpDlG9bOvhm0lAyrINPl/T0XDJfbyjAOMB5XUxiSN7LuPDkJ7o7MnkwQsjaCNjF37/34V+IRateBMlGZiczGDQ=="
-    },
-    {
-     "id": "sr-ru-b2-audio-f",
-     "kind": "audio",
-     "native": "ru",
-     "target": "sr",
-     "voice": "f",
-     "title": "Сербский — уровень B2 · озвучка, женский голос",
-     "version": "1.0.4",
-     "requiresCoreApi": 1,
-     "level": "B2",
-     "requires": [
-      "sr-ru-b2"
-     ],
-     "size": 54873910,
-     "sha256": "d7f077fc6ecc8c632c803de2d0c55cc30115af8578f7267785b1ef3968ec8c3a",
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.2/sr-ru-b2-audio-f-1.0.4.zip",
-     "channel": "stable",
-     "notes": "№40 Партия A (защитные замены, страж 0 нарушений)",
-     "mirrors": [
-      "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.4.zip"
-     ],
-     "changelog": {
-      "ru": [
-       "№40 партия A: озвучка «гнежђење» (w4257) и «излечење» (w4624) — синтез гейтом v3 (0.737 / 0.842)"
+      "id": "sr-base",
+      "lang": "sr",
+      "title": "Сербский — базовый (A1): слова, алфавит, озвучка-оглавление",
+      "version": "1.0.0",
+      "levels": [
+        "A1"
       ],
-      "en": [
-       "№40 party A: voices “gneždjenje” (w4257) and “izlečenje” (w4624) — gate v3 synthesis"
-      ]
-     },
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.4.files.json",
-     "filesManifestSha256": "115c80753a27ca75db8a81a4eaa8e66bc1fd0d721e5a43b01bb06ba004bfbd46",
-     "deltas": [
-      {
-       "from": "1.0.0",
-       "to": "1.0.4",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.0-to-1.0.4.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.0-to-1.0.4.delta.zip"
-       ],
-       "size": 506413,
-       "sha256": "174cf0c8273a49a0585e17d52a5f99ecd2c02343d15821f82290265e271607cc"
-      },
-      {
-       "from": "1.0.1",
-       "to": "1.0.4",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.1-to-1.0.4.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.1-to-1.0.4.delta.zip"
-       ],
-       "size": 403955,
-       "sha256": "23ef3e531ecc3c55c8a778c3276230a7cc48571fd8f33820089a0137af742c93"
-      },
-      {
-       "from": "1.0.2",
-       "to": "1.0.4",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.2-to-1.0.4.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.2-to-1.0.4.delta.zip"
-       ],
-       "size": 382973,
-       "sha256": "5148ce40f6c8bc2efef083be78b2254b1b985d053296988237fb6b104b8fa78e"
-      },
-      {
-       "from": "1.0.3",
-       "to": "1.0.4",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-f-1.0.3-to-1.0.4.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-f-1.0.3-to-1.0.4.delta.zip"
-       ],
-       "size": 11483,
-       "sha256": "4a61fc648337856d6c6329e0442309abf164989b5f9881d718a269a30b3a698e"
-      }
-     ],
-     "sig": "WiBRyRI/UMZ4NfOySvqNmCRERboBov72CoxhzSPfijWUg5rlVPI9Leqqq+rpFTYJ+1fo+Z7RHg3ZVSIJO1BJDA=="
-    },
-    {
-     "id": "sr-ru-b2-audio-m",
-     "kind": "audio",
-     "native": "ru",
-     "target": "sr",
-     "voice": "m",
-     "title": "Сербский — уровень B2 · озвучка, мужской голос",
-     "version": "1.0.2",
-     "requiresCoreApi": 1,
-     "level": "B2",
-     "requires": [
-      "sr-ru-b2"
-     ],
-     "size": 53673063,
-     "sha256": "617803e145d7529d1c49ea27c4b7f5f76f33c3fb2e9c20e028668c1b42cb425a",
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.1.6/sr-ru-b2-audio-m-1.0.2.zip",
-     "channel": "stable",
-     "notes": "sr-ru-b2-audio-m-1.0.1.zip",
-     "mirrors": [
-      "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-m-1.0.2.zip"
-     ],
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-m-1.0.2.files.json",
-     "filesManifestSha256": "3f80224b817b30e1a2bd852418daaa3f78463d64e635d7b678036d81cdcb6049",
-     "deltas": [
-      {
-       "from": "1.0.0",
-       "to": "1.0.2",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-m-1.0.0-to-1.0.2.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-m-1.0.0-to-1.0.2.delta.zip"
-       ],
-       "size": 151619,
-       "sha256": "8a0bd23dcf59f2d8996a5657abe63500e6730c66e930b1228e8d60e709f7c7c4"
-      },
-      {
-       "from": "1.0.1",
-       "to": "1.0.2",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-b2-audio-m-1.0.1-to-1.0.2.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-b2-audio-m-1.0.1-to-1.0.2.delta.zip"
-       ],
-       "size": 111183,
-       "sha256": "b4e42d303b57b0638388874b26fe3c94c8a81abeacad451bbbbeaa5388f5a661"
-      }
-     ],
-     "sig": "6f7QE6XX7w727+TCIX19+/iLE5BBiuexRRyX479li8vwrbtlKAbjlBa6ro3HdhOYkh1No8DKd8wFguYmUieeBg=="
-    },
-    {
-     "id": "sr-ru-qa-a2-1",
-     "kind": "extra",
-     "native": "ru",
-     "target": "sr",
-     "title": "Вопросы A2 · часть 1 (банк «Вопрос – ответ»)",
-     "version": "1.0.0",
-     "requiresCoreApi": 1,
-     "requires": [
-      "sr-ru-a2"
-     ],
-     "size": 62923,
-     "sha256": "e2eb50e06d3e32c9c901635abbe78ac1b7e3ef1e5013631150ab65646f9b6ea3",
-     "channel": "stable",
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-extra-v1.0.0/sr-ru-qa-a2-1-1.0.0.zip",
-     "notes": "Этап 3c.2 (инструкция №8): тематический пак extra; замена легаси PKGDL",
-     "mirrors": [
-      "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-qa-a2-1-1.0.0.zip",
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-qa-a2-1-1.0.0.zip"
-     ],
-     "sig": "hNpMJI4ksq9Iz/pVI36zVFitGtw3nLWnOit42jGARoKJc90+5zbqXMW0t8EKvqfsWGJyh5oIhZtS5iRcMg6iBw=="
-    },
-    {
-     "id": "sr-ru-qa-b1-1",
-     "kind": "extra",
-     "native": "ru",
-     "target": "sr",
-     "title": "Вопросы B1 · часть 1 (банк «Вопрос – ответ»)",
-     "version": "1.0.0",
-     "requiresCoreApi": 1,
-     "requires": [
-      "sr-ru-b1"
-     ],
-     "size": 90767,
-     "sha256": "66ece1cfb3b736e19e855278db47efdb10fcd8c444a61ceb3abb996b5986c87f",
-     "channel": "stable",
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-extra-v1.0.0/sr-ru-qa-b1-1-1.0.0.zip",
-     "notes": "Этап 3c.2 (инструкция №8): тематический пак extra; замена легаси PKGDL",
-     "mirrors": [
-      "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-qa-b1-1-1.0.0.zip",
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-qa-b1-1-1.0.0.zip"
-     ],
-     "sig": "wwGe/5kC2rp/gojlvPvrNiM82QYRmjrcn6nTvYDJ7BrNXV4OIS15kx0Ptc4abLovHR865tPqKidn68CxHWYqBw=="
-    },
-    {
-     "id": "sr-ru-asr-models",
-     "kind": "extra",
-     "native": "ru",
-     "target": "sr",
-     "title": "Модели встроенного распознавания речи (Whisper ONNX)",
-     "version": "1.0.0",
-     "requiresCoreApi": 1,
-     "requires": [],
-     "size": 95560133,
-     "sha256": "906dce357f95a81d9fda84082d1a8f909abce606d060888b49b4be69c651bd7f",
-     "channel": "stable",
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-extra-v1.0.0/sr-ru-asr-models-1.0.0.zip",
-     "notes": "Этап 3c.2 (инструкция №8): тематический пак extra; замена легаси PKGDL",
-     "mirrors": [
-      "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-asr-models-1.0.0.zip"
-     ],
-     "sig": "x4b1rUXTSJ6AShiz3SItAjsYrfcSiO7fY8p4I9Dn6wyB8+6xrlJLPV/Vp3rxieTp5R2nghOBMxt3HIiXiySHBQ=="
+      "requiresCoreApi": 1,
+      "size": 247211,
+      "sha256": "b6a5d75990201ba7ddf3a8e9fc3c5075afdc6cb5088efb15b477ebff7225359b",
+      "channel": "stable",
+      "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-base-v1.0.0/sr-base-1.0.0.zip",
+      "notes": "Стартовый пакет: 569 слов A1, алфавит/транслитерация, категории, синонимы, аудио-оглавление (1151 ключ). Формат — docs/contracts/pack.schema.json (этап 3, инструкция №6 B4).",
+      "sig": "WB8oZiAzOTRwIGVwN2mkWzVxRzKuoq6/5EnzkjHPVfL5bpkYD4hxef10lXhh98rqTpoMDvFta+lmJGZbmGCmBw=="
     }
-   ],
-   "bundles": [
-    {
-     "id": "sr-ru-a1",
-     "level": "A1",
-     "title": "Уровень A1",
-     "parts": [
-      "sr-ru-a1",
-      "sr-ru-a1-audio-m",
-      "sr-ru-a1-audio-f"
-     ],
-     "size": 18042387,
-     "version": "2.0.4",
-     "words": 569
-    },
-    {
-     "id": "sr-ru-a2",
-     "level": "A2",
-     "title": "Уровень A2",
-     "parts": [
-      "sr-ru-a2",
-      "sr-ru-a2-audio-m",
-      "sr-ru-a2-audio-f"
-     ],
-     "size": 34266701,
-     "version": "2.0.4",
-     "words": 1355
-    },
-    {
-     "id": "sr-ru-b1",
-     "level": "B1",
-     "title": "Уровень B1",
-     "parts": [
-      "sr-ru-b1",
-      "sr-ru-b1-audio-m",
-      "sr-ru-b1-audio-f"
-     ],
-     "size": 55018684,
-     "version": "2.1.4",
-     "words": 1075
-    },
-    {
-     "id": "sr-ru-b2",
-     "level": "B2",
-     "title": "Уровень B2",
-     "parts": [
-      "sr-ru-b2",
-      "sr-ru-b2-audio-m",
-      "sr-ru-b2-audio-f"
-     ],
-     "size": 110433639,
-     "version": "2.0.5",
-     "words": 1993
-    }
-   ]
-  },
-  {
-   "native": "ru",
-   "target": "en",
-   "title": "Английский с русского",
-   "targetTitle": "Английский",
-   "packs": [
-    {
-     "id": "en-ru-base",
-     "kind": "base",
-     "native": "ru",
-     "target": "en",
-     "scripts": [
-      "latn"
-     ],
-     "defaultScript": "latn",
-     "title": "Английский — база: латиница, категории",
-     "version": "1.0.0",
-     "requiresCoreApi": 1,
-     "size": 948,
-     "sha256": "c73d5f37aae9ea184539b0e6b88ecba726751f36cadf1d67d6a65fc33befe671",
-     "channel": "beta",
-     "mirrors": [
-      "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/en-ru-base-1.0.0.zip",
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/en-ru-base-1.0.0.zip"
-     ],
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-en-ru-skeleton-v1.0.0/en-ru-base-1.0.0.zip",
-     "sig": "op7oCfwkmjAMFbRwkSMNUC75JD1YXo53HiNE3AGK+Y8yc7F1mmYCiYzpo7+Bziaeg7IC77xmQPur1VsNMF32DA=="
-    },
-    {
-     "id": "en-ru-a1",
-     "kind": "level",
-     "native": "ru",
-     "target": "en",
-     "level": "A1",
-     "scripts": [
-      "latn"
-     ],
-     "defaultScript": "latn",
-     "title": "Английский — уровень A1 (скелет)",
-     "version": "1.0.0",
-     "requiresCoreApi": 1,
-     "requires": [
-      "en-ru-base"
-     ],
-     "words": 50,
-     "size": 10234,
-     "sha256": "f8cd493fba9d9a36c4415727878fe6602c057b2d16c7563f3d351ce065965544",
-     "channel": "beta",
-     "mirrors": [
-      "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/en-ru-a1-1.0.0.zip",
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/en-ru-a1-1.0.0.zip"
-     ],
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-en-ru-skeleton-v1.0.0/en-ru-a1-1.0.0.zip",
-     "sig": "97LGUtXLXu4T3GVS3gGZOqL4WVNXZGM5Vqzp/Rnj/8ZIBnGCUV9Q+o2lF1/r6zIEwGcBaD2pYV0w/SYWUZp1BQ=="
-    }
-   ],
-   "bundles": [
-    {
-     "id": "en-ru-a1",
-     "level": "A1",
-     "title": "Уровень A1",
-     "parts": [
-      "en-ru-a1"
-     ],
-     "size": 10234,
-     "version": "1.0.0",
-     "words": 50
-    }
-   ]
-  },
-  {
-   "native": "en",
-   "target": "sr",
-   "title": "Serbian from English",
-   "targetTitle": "Serbian",
-   "packs": [
-    {
-     "id": "sr-en-base",
-     "kind": "base",
-     "native": "en",
-     "target": "sr",
-     "title": "Serbian — starter: alphabet, transliteration, categories, alphabet audio",
-     "version": "1.0.1",
-     "requiresCoreApi": 1,
-     "size": 238607,
-     "sha256": "e1d9afb91c88de03804b04bb4923374db5ba2aa7eab17837300d0ca848e5d437",
-     "channel": "stable",
-     "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.3/sr-en-base-1.0.1.zip",
-     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-en-base-1.0.1.zip"
-     ],
-     "notes": "№45 п.2: meta/categories.json — ключи = id тем (+en), фикс «Без темы»",
-     "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-en-base-1.0.1.files.json",
-     "filesManifestSha256": "eb90688d258d6c9e08f3d6c93c8a6d6d37ed66a8484043e07707ec3bf07eb8cf",
-     "deltas": [
-      {
-       "from": "1.0.0",
-       "to": "1.0.1",
-       "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-en-base-1.0.0-to-1.0.1.delta.zip",
-       "mirrors": [
-        "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-en-base-1.0.0-to-1.0.1.delta.zip"
-       ],
-       "size": 4297,
-       "sha256": "21dbc2188066d3c041a94250c6639a34b07d988760d34f54c8d71aa1cad1bf02"
-      }
-     ],
-     "sig": "z2T3agzd5sXQ72nxZYaiZZBWFWPfweNcGHb2kg+aqtD2opujXAlfBxo2osaSD0LIxcVYZ9807cMiQ/I5DswuDQ=="
-    }
-   ],
-   "bundles": [
-    {
-     "id": "sr-en-base",
-     "level": "starter",
-     "title": "Starter pack",
-     "parts": [
-      "sr-en-base"
-     ],
-     "size": 237972,
-     "version": "1.0.0"
-    }
-   ]
-  }
- ],
- "packs": [
-  {
-   "id": "sr-base",
-   "lang": "sr",
-   "title": "Сербский — базовый (A1): слова, алфавит, озвучка-оглавление",
-   "version": "1.0.0",
-   "levels": [
-    "A1"
-   ],
-   "requiresCoreApi": 1,
-   "size": 247211,
-   "sha256": "b6a5d75990201ba7ddf3a8e9fc3c5075afdc6cb5088efb15b477ebff7225359b",
-   "channel": "stable",
-   "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-base-v1.0.0/sr-base-1.0.0.zip",
-   "notes": "Стартовый пакет: 569 слов A1, алфавит/транслитерация, категории, синонимы, аудио-оглавление (1151 ключ). Формат — docs/contracts/pack.schema.json (этап 3, инструкция №6 B4).",
-   "sig": "WB8oZiAzOTRwIGVwN2mkWzVxRzKuoq6/5EnzkjHPVfL5bpkYD4hxef10lXhh98rqTpoMDvFta+lmJGZbmGCmBw=="
-  }
- ],
- "sig": "RVGmM17keTY1J/mfIYcgU7W8I/Cqam0G84fHf7ayREmHsDmzGMp6OlhGuB7KOP4MrcKMtPGwfYWWSbkrLW8MDQ=="
+  ],
+  "sig": "RVGmM17keTY1J/mfIYcgU7W8I/Cqam0G84fHf7ayREmHsDmzGMp6OlhGuB7KOP4MrcKMtPGwfYWWSbkrLW8MDQ=="
 }
