@@ -1,41 +1,37 @@
 {
-  "version": "2.60.59",
-  "code": 552,
-  "notes": "15.12 (этап 2, формы): грамматика живого урока — рефлексивные глаголы по правилу «се» перед формой: «Он се купа», «Они су се купали» — без лишнего «је» и без двойного «се» в вариантах ответа; глагол «спать» звучит как «спавати», «долго» — перед глаголом. Пак A1 2.0.12 приносит блок «Формы» в живой урок: в паках 2.0.10 карточек форм не было, блок был пуст.",
-  "updatedAt": "2026-12-15T23:59:00+00:00",
-  "apkVersion": "2.60.59",
-  "apkCode": 552,
-  "apkTag": "apk-v2.60.59",
+  "version": "2.60.60",
+  "code": 553,
+  "notes": "16.12 (доработки форм): в карточках форм больше нет чужой правильной формы среди вариантов — «Ово је ___» не соседствует с «пилетина» (sg.nom другого слова); дистракторы собираются из форм того же слова и других ключей. Уроки из одних глаголов («утренние ритуалы») теперь тоже получают карточки форм — бюджет больше не зависит от блока «род/вид».",
+  "updatedAt": "2026-12-16T01:30:00+00:00",
+  "apkVersion": "2.60.60",
+  "apkCode": 553,
+  "apkTag": "apk-v2.60.60",
   "apk": {
-    "version": "2.60.59",
-    "code": 552,
-    "tag": "apk-v2.60.59",
+    "version": "2.60.60",
+    "code": 553,
+    "tag": "apk-v2.60.60",
     "full": {
       "name": "srpski-od-nule.apk",
-      "sha256": "f51f7964dff3672eda73d20a114ad04a208f7e7bb5f1a576281ef575891836d1",
-      "size": 281295265
+      "sha256": "36dca6508e604edcec0894ae42ae2f24658c68c1b6cc7bfb8c1c10132f1ffeb0",
+      "size": 281295425
     },
     "core": {
       "name": "srpski-od-nule-core.apk",
-      "sha256": "c203c1872b8ea6e262ddabb2fc8e2cd3c1199cf09b6b774fcc33d1ab13250316",
-      "size": 3958842
+      "sha256": "b6f1a6b06fcec32a1f32d0fa7555b6ba2dd9717790b52ed9ab8b715d26d0d9d0",
+      "size": 3959002
     },
-    "sig": "MnXP1cV0KWfUyIrxywe9HG4yfhc9w6ibiR4l1HBPUlfjb7IOglGDkirlKpS+JGMKCDBSI9wl+zE1KaN72HMbAA=="
+    "sig": "kP1bOtfI3yIAt5aqCWHTDkplEcw4i1lFbD6a++nCArkSWltRj0UwVmXWJfybV0MFmeRhMQLbrN8zXheTyxZhAw=="
   },
   "apkCore": "srpski-od-nule-core.apk",
   "hotBundle": {
     "enabled": true,
-    "version": "2.60.59",
-    "code": 552,
-    "sha256": "a6ad0c60c125ce6688d142d52299421b91d76902369223b840a3b921a45a6330",
-    "size": 8640979,
+    "version": "2.60.60",
+    "code": 553,
+    "sha256": "6859e43839aa886dfee8ed17b17aa1ff4a3d03b49669782fa67e8ef7d52a28d1",
+    "size": 8641146,
     "files": 100,
-    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-552.zip",
+    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-553.zip",
     "minApkCode": 552,
-    "sig": "wXhg9fZZv75f22bIW0rAegmF8E92qS5sutsu4RILE/dpFFBF8t/rio7d9rouPc4Kyadzk7Rd6fGi25y2JqbcBg=="
-  },
-  "layers": {
-    "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
-    "sha256": "30605071e8c3f23a5c5be1da4a4f10293db70c95d84e76c7d06a914402e970ca"
+    "sig": "AiTlDOU6wBmlZysuzHnWyoujsx9PQyi526hlm69+OmYZPYSTjZuPhoW8u3IjG0XeBU3gkdi1bmPI3Q67nfbnBw=="
   }
 }
