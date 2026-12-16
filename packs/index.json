@@ -92,7 +92,7 @@
       "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.12.zip"
      ],
      "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.12.files.json",
-     "filesManifestSha256": "a6c247ee6228650c46431b06b9b2025b13a519dfde4c66beb673968abb5084f4",
+     "filesManifestSha256": "90f14ed11b72bc31abe3e80ff2066e5cb99e28ddebed0b14df64fba54d5bd566",
      "deltas": [
       {
        "from": "2.0.10",
