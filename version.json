@@ -1,41 +1,37 @@
 {
-  "version": "2.60.60",
-  "code": 553,
-  "notes": "16.12 (доработки форм): в карточках форм больше нет чужой правильной формы среди вариантов — «Ово је ___» не соседствует с «пилетина» (sg.nom другого слова); дистракторы собираются из форм того же слова и других ключей. Уроки из одних глаголов («утренние ритуалы») теперь тоже получают карточки форм — бюджет больше не зависит от блока «род/вид».",
-  "updatedAt": "2026-12-16T01:30:00+00:00",
-  "apkVersion": "2.60.60",
-  "apkCode": 553,
-  "apkTag": "apk-v2.60.60",
+  "version": "2.60.61",
+  "code": 554,
+  "notes": "16.12 (этап 3, подсказки): в уроке появились подсказки «Как использовать» и «Почему так», реплики Bazits в диалогах и настройка «Подсказки» (Настройки → Обучение) — 182 подсказки уровня A1. Быстрое обновление сообщает о статусе и объясняет ошибки словами; скачанные APK больше не копятся — папка обновлений чистится автоматически (Настройки → Сервис и обновления). Исправлены переводы с сербскими окончаниями: гараж, жираф, тариф, хобби.",
+  "updatedAt": "2026-12-16T23:42:00+00:00",
+  "apkVersion": "2.60.61",
+  "apkCode": 554,
+  "apkTag": "apk-v2.60.61",
   "apk": {
-    "version": "2.60.60",
-    "code": 553,
-    "tag": "apk-v2.60.60",
+    "version": "2.60.61",
+    "code": 554,
+    "tag": "apk-v2.60.61",
     "full": {
       "name": "srpski-od-nule.apk",
-      "sha256": "36dca6508e604edcec0894ae42ae2f24658c68c1b6cc7bfb8c1c10132f1ffeb0",
-      "size": 281295425
+      "sha256": "3784fcd7af90374a06be4541308554cda70be69088a9143304cdfd575b1d2eac",
+      "size": 281298913
     },
     "core": {
       "name": "srpski-od-nule-core.apk",
-      "sha256": "b6f1a6b06fcec32a1f32d0fa7555b6ba2dd9717790b52ed9ab8b715d26d0d9d0",
-      "size": 3959002
+      "sha256": "f3749fa5bad76bd65b46fddda280f70b79b6ed93c4f63e39cc9b3558dd5d0742",
+      "size": 3962490
     },
-    "sig": "kP1bOtfI3yIAt5aqCWHTDkplEcw4i1lFbD6a++nCArkSWltRj0UwVmXWJfybV0MFmeRhMQLbrN8zXheTyxZhAw=="
+    "sig": "1r4TY1PXiqr+PsPB8WuhQTMz/g+Q383W6cjRND5kb7hIoAtvc0fuKZENz6pclwgf2t2x0ICHkZXTiJjPcU2KAw=="
   },
   "apkCore": "srpski-od-nule-core.apk",
   "hotBundle": {
     "enabled": true,
-    "version": "2.60.60",
-    "code": 553,
-    "sha256": "6859e43839aa886dfee8ed17b17aa1ff4a3d03b49669782fa67e8ef7d52a28d1",
-    "size": 8641146,
+    "version": "2.60.61",
+    "code": 554,
+    "sha256": "d5b3199971d0559a49ea4dfe8c3f24e4e49724f71a21c34016e5b325f83968ff",
+    "size": 8644379,
     "files": 100,
-    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-553.zip",
-    "minApkCode": 552,
-    "sig": "AiTlDOU6wBmlZysuzHnWyoujsx9PQyi526hlm69+OmYZPYSTjZuPhoW8u3IjG0XeBU3gkdi1bmPI3Q67nfbnBw=="
-  },
-  "layers": {
-    "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
-    "sha256": "fcac75f34476d93da312871ce8d173dc5905fd1a677a8b4e28aa4296fa7a1d9e"
+    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-554.zip",
+    "minApkCode": 553,
+    "sig": "5j9NVOkwtNJCDTPhfiIZr7kL8nSVlfx4sVO5xyVwuk/ufpOMRhm2lZVXR53YbmRpO6vK5+SUVNV9tu/qZ08NCA=="
   }
 }

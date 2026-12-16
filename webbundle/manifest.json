@@ -1,15 +1,16 @@
 {
   "enabled": true,
-  "version": "2.60.60",
-  "code": 553,
-  "sha256": "6859e43839aa886dfee8ed17b17aa1ff4a3d03b49669782fa67e8ef7d52a28d1",
-  "size": 8641146,
+  "version": "2.60.61",
+  "code": 554,
+  "sha256": "d5b3199971d0559a49ea4dfe8c3f24e4e49724f71a21c34016e5b325f83968ff",
+  "size": 8644379,
   "files": 100,
-  "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-553.zip",
-  "minApkCode": 552,
-  "sig": "AiTlDOU6wBmlZysuzHnWyoujsx9PQyi526hlm69+OmYZPYSTjZuPhoW8u3IjG0XeBU3gkdi1bmPI3Q67nfbnBw==",
-  "nativeHash": "99261d99f1f2952774ff478d831936ef936f55677e7f46c690edaa5567fc3054",
+  "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-554.zip",
+  "minApkCode": 553,
+  "sig": "5j9NVOkwtNJCDTPhfiIZr7kL8nSVlfx4sVO5xyVwuk/ufpOMRhm2lZVXR53YbmRpO6vK5+SUVNV9tu/qZ08NCA==",
+  "nativeHash": "8315311ce4b0221508edda52c17b2423c65e94d7dbc999ff7881df01b9f5d11e",
   "hashes": {
+    "554": "8315311ce4b0221508edda52c17b2423c65e94d7dbc999ff7881df01b9f5d11e",
     "552": "99261d99f1f2952774ff478d831936ef936f55677e7f46c690edaa5567fc3054",
     "553": "99261d99f1f2952774ff478d831936ef936f55677e7f46c690edaa5567fc3054"
   }
