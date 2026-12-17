@@ -1,41 +1,37 @@
 {
-  "version": "2.60.61",
-  "code": 554,
-  "notes": "16.12 (этап 3, подсказки): в уроке появились подсказки «Как использовать» и «Почему так», реплики Bazits в диалогах и настройка «Подсказки» (Настройки → Обучение) — 182 подсказки уровня A1. Быстрое обновление сообщает о статусе и объясняет ошибки словами; скачанные APK больше не копятся — папка обновлений чистится автоматически (Настройки → Сервис и обновления). Исправлены переводы с сербскими окончаниями: гараж, жираф, тариф, хобби.",
-  "updatedAt": "2026-12-16T23:42:00+00:00",
-  "apkVersion": "2.60.61",
-  "apkCode": 554,
-  "apkTag": "apk-v2.60.61",
+  "version": "2.60.62",
+  "code": 555,
+  "notes": "17.12 (сложность урока): вместо «длины» — пресеты «Лёгкий / Нормальный / Углублённый»: примерно 2, 4 и до 6 заданий на слово; урок растёт с числом новых слов, карточка честно показывает «≈ N заданий · около M мин». «Лёгкий» — только выбор перевода и «вставь слово», без ввода с клавиатуры; «Углублённый» добавляет аудио, диктант и сборку фраз. Кнопка «Настроить сложность урока» — в карточке урока.",
+  "updatedAt": "2026-12-17T21:15:26+00:00",
+  "apkVersion": "2.60.62",
+  "apkCode": 555,
+  "apkTag": "apk-v2.60.62",
   "apk": {
-    "version": "2.60.61",
-    "code": 554,
-    "tag": "apk-v2.60.61",
+    "version": "2.60.62",
+    "code": 555,
+    "tag": "apk-v2.60.62",
     "full": {
       "name": "srpski-od-nule.apk",
-      "sha256": "3784fcd7af90374a06be4541308554cda70be69088a9143304cdfd575b1d2eac",
-      "size": 281298913
+      "sha256": "5d0f7e0a838a764d285c9fc80f2d631b760e36320dd2e69e7b14aba21e8d573d",
+      "size": 281298909
     },
     "core": {
       "name": "srpski-od-nule-core.apk",
-      "sha256": "f3749fa5bad76bd65b46fddda280f70b79b6ed93c4f63e39cc9b3558dd5d0742",
-      "size": 3962490
+      "sha256": "76810d1df937da46984e58965e51cb3e82ae6cc4d0bd89a8903967c5c869e4ae",
+      "size": 3962486
     },
-    "sig": "1r4TY1PXiqr+PsPB8WuhQTMz/g+Q383W6cjRND5kb7hIoAtvc0fuKZENz6pclwgf2t2x0ICHkZXTiJjPcU2KAw=="
+    "sig": "E2k/U+M9xKN84ZPlFjpul2UUPuzmgXqnZTUAFgeB9JuhAHBS14pxQBD2oIZQECnCXsG8qlvDNBbRy3XkC1BKBA=="
   },
   "apkCore": "srpski-od-nule-core.apk",
   "hotBundle": {
     "enabled": true,
-    "version": "2.60.61",
-    "code": 554,
-    "sha256": "d5b3199971d0559a49ea4dfe8c3f24e4e49724f71a21c34016e5b325f83968ff",
-    "size": 8644379,
+    "version": "2.60.62",
+    "code": 555,
+    "sha256": "edd3ede4d8ee854c9b09ea49b4a80adcdd507238d8cb5484f268f8e40a1a8ab5",
+    "size": 8644370,
     "files": 100,
-    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-554.zip",
+    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-555.zip",
     "minApkCode": 553,
-    "sig": "5j9NVOkwtNJCDTPhfiIZr7kL8nSVlfx4sVO5xyVwuk/ufpOMRhm2lZVXR53YbmRpO6vK5+SUVNV9tu/qZ08NCA=="
-  },
-  "layers": {
-    "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
-    "sha256": "49d9474dd2569c18c16821af2918246b3c1d797bfd4753d7969b712a28e175fe"
+    "sig": "blN3rMCnUUHKunOFexdQGSMmjPINTXF0YErc0Rpsf65KMYgRdigjvxXFqTBOPxNyWe1bYKVEghTjPe60QxbRCA=="
   }
 }
