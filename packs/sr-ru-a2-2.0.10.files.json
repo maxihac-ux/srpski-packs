@@ -1,0 +1,33 @@
+{
+ "contentHash": "c7060e160d174c72db3a632cc0409d04d0b7a638187b9871c8cdbce5921770dd",
+ "files": {
+  "content/ai-dialogs.json": {
+   "sha256": "48185ec41732c3aa95f8ec2aa9c0bfa64ab638bb4168fdc6d3482e32ef68bc8b",
+   "size": 1977
+  },
+  "content/dialogs.json": {
+   "sha256": "54275ef2f1dbb369583ec492f36d15e19b57ee8bbc99b9c1ae5fe577e20c02cf",
+   "size": 3303
+  },
+  "content/grammar.json": {
+   "sha256": "653f691420370fe75fcc27a5ef2e021d4542b52cf4abf930177d618acb8a8fa4",
+   "size": 142211
+  },
+  "content/qa.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "size": 3
+  },
+  "content/words.json": {
+   "sha256": "6af8fbcde491114c54d8aa1f84b990854650ed7587e08d2d8b2d86249c4b402b",
+   "size": 807710
+  },
+  "meta/audio-map.json": {
+   "sha256": "de0545edd1f8ec0cf073b63d00f24747f5dd1c3da1fcbf5e9f3264a83bbdd99d",
+   "size": 122190
+  },
+  "pack.json": {
+   "sha256": "17d71ee6dbaa04cc269d6e4b855d80a529f82ab703f6b4cd97ac8ead654550d1",
+   "size": 412
+  }
+ }
+}
