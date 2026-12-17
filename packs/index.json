@@ -1,6 +1,6 @@
 {
   "indexVersion": 2,
-  "generatedAt": "2026-12-16T23:49:11+00:00",
+  "generatedAt": "2026-12-17T04:24:03+00:00",
   "pairs": [
     {
       "native": "ru",
@@ -80,39 +80,39 @@
             "sr-ru-base"
           ],
           "title": "Сербский — уровень A1",
-          "version": "2.0.13",
+          "version": "2.0.14",
           "requiresCoreApi": 1,
-          "size": 1469566,
-          "sha256": "c57c17f5a6e022fa694062259ac9a187f51f536eb4e3248a4bc365c6a802fce7",
+          "size": 1469790,
+          "sha256": "860333656b82362afa62b7c3b46b6714639a899c7e8a04c923fcfea30fcb51fb",
           "channel": "stable",
-          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.7/sr-ru-a1-2.0.13.zip",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.8/sr-ru-a1-2.0.14.zip",
           "words": 569,
-          "notes": "2.60.61 (этап 3): content/tips.json — подсказки урока (schema tips/1, confirmed, 182): «Как использовать» / «Почему так», реплики Bazits, настройка «Подсказки»; остальные файлы — как в 2.0.12",
+          "notes": "Подсказки: 181, дубли разведены — сняты t-baz-8 и t-baz-11, переписаны 12 подсказок, новая t-vrb-use-14 (w757 «разумевати»), правки t-gre-use-1 («лаку ноћ») и t-tim-mistake-3 («са́та»); остальные файлы — как в 2.0.13",
           "mirrors": [
-            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.13.zip"
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.14.zip"
           ],
-          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.13.files.json",
-          "filesManifestSha256": "9a51147af9c3911054efeffd1501b55ee57a4f8729e77fb10c78c5fe0ffff248",
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.14.files.json",
+          "filesManifestSha256": "a95bb8ad8dd3514720dfb457513cb0d2d90af941aaa792a55d0f46dff4d86304",
           "deltas": [
             {
-              "from": "2.0.12",
-              "to": "2.0.13",
-              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.12-to-2.0.13.delta.zip",
+              "from": "2.0.13",
+              "to": "2.0.14",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.13-to-2.0.14.delta.zip",
               "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.12-to-2.0.13.delta.zip"
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.13-to-2.0.14.delta.zip"
               ],
-              "size": 77019,
-              "sha256": "116e71f01066b175f0205dc13f50c1bfd314aaf5d53ade95693889801c624ab6"
+              "size": 77243,
+              "sha256": "c95444195753b873fb48740013b3b31f912868dac25d16a5a0051dac7ddbe1b2"
             },
             {
-              "from": "2.0.9",
-              "to": "2.0.13",
-              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.9-to-2.0.13.delta.zip",
+              "from": "2.0.12",
+              "to": "2.0.14",
+              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.12-to-2.0.14.delta.zip",
               "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.9-to-2.0.13.delta.zip"
+                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.12-to-2.0.14.delta.zip"
               ],
-              "size": 721576,
-              "sha256": "35482c1c47bf5fe2c7d3a081859c0159844f8b945297c8b7c890f6e394decbfe"
+              "size": 77243,
+              "sha256": "67b16c3a329595f5445d13f18a25ec55cf6c888380ad728ac319ae081ec98467"
             }
           ],
           "sig": "W/4JP0Oy1N3/nOGEApUcP5sv8TwIXEBdOGz4JUtuAVdWh/aupVFjmHo6Hg4mkFT360+gpXUDye14fDz5sog1AA=="
