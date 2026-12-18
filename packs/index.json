@@ -288,7 +288,7 @@
             ]
           },
           "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-audio-f-1.0.10.files.json",
-          "filesManifestSha256": "20e141ae45219d0a6cedd42f4658d808f85312d6b27f60a387d5b180e4dc75df",
+          "filesManifestSha256": "ae86ab723d75547ad2d5cf8b4c9aa1481fbe84a2a08fd16fc8c1e2561e8b8b91",
           "deltas": [
             {
               "from": "1.0.9",
@@ -475,7 +475,7 @@
             ]
           },
           "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a2-audio-m-1.0.8.files.json",
-          "filesManifestSha256": "908ab7be04459c3e96f22fa19230f62605f7031f27eb4ef6ee920ffc5000d609",
+          "filesManifestSha256": "a458109469907a7147bbf321a7a17c6545747e2b9f95c904b3111c6f0b0a2b17",
           "deltas": [
             {
               "from": "1.0.7",
