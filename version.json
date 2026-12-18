@@ -1,41 +1,37 @@
 {
-  "version": "2.60.62",
-  "code": 555,
+  "version": "2.60.63",
+  "code": 556,
   "notes": "17.12 (сложность урока): вместо «длины» — пресеты «Лёгкий / Нормальный / Углублённый»: примерно 2, 4 и до 6 заданий на слово; урок растёт с числом новых слов, карточка честно показывает «≈ N заданий · около M мин». «Лёгкий» — только выбор перевода и «вставь слово», без ввода с клавиатуры; «Углублённый» добавляет аудио, диктант и сборку фраз. Кнопка «Настроить сложность урока» — в карточке урока.",
   "updatedAt": "2026-12-17T21:15:26+00:00",
-  "apkVersion": "2.60.62",
-  "apkCode": 555,
-  "apkTag": "apk-v2.60.62",
+  "apkVersion": "2.60.63",
+  "apkCode": 556,
+  "apkTag": "apk-v2.60.63",
   "apk": {
-    "version": "2.60.62",
-    "code": 555,
-    "tag": "apk-v2.60.62",
+    "version": "2.60.63",
+    "code": 556,
+    "tag": "apk-v2.60.63",
     "full": {
       "name": "srpski-od-nule.apk",
-      "sha256": "5d0f7e0a838a764d285c9fc80f2d631b760e36320dd2e69e7b14aba21e8d573d",
-      "size": 281298909
+      "sha256": "9e71696af8a4bb36299a88e89f972745f39ff71cfb87f8b3b932fe125ce830e0",
+      "size": 281311115
     },
     "core": {
       "name": "srpski-od-nule-core.apk",
-      "sha256": "76810d1df937da46984e58965e51cb3e82ae6cc4d0bd89a8903967c5c869e4ae",
-      "size": 3962486
+      "sha256": "67b6098e8a78e74662c0ff9453991712dfa78284addf7324a4a5ae07855a164f",
+      "size": 3974692
     },
-    "sig": "E2k/U+M9xKN84ZPlFjpul2UUPuzmgXqnZTUAFgeB9JuhAHBS14pxQBD2oIZQECnCXsG8qlvDNBbRy3XkC1BKBA=="
+    "sig": "OLxL6/9N33CRcdNwZDGJEbMPG91+ByA0DgbZw43Xw5+Fod0ogIhIeaRsWOvHntazjC9aXdDpqOcaUG+0EEv1CQ=="
   },
   "apkCore": "srpski-od-nule-core.apk",
   "hotBundle": {
     "enabled": true,
-    "version": "2.60.62",
-    "code": 555,
-    "sha256": "edd3ede4d8ee854c9b09ea49b4a80adcdd507238d8cb5484f268f8e40a1a8ab5",
-    "size": 8644370,
-    "files": 100,
-    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-555.zip",
+    "version": "2.60.63",
+    "code": 556,
+    "sha256": "c172536a7455970d0c855e810a0fce55d63b35dd2181a2c69499d73c072e331b",
+    "size": 8656059,
+    "files": 102,
+    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-556.zip",
     "minApkCode": 553,
-    "sig": "blN3rMCnUUHKunOFexdQGSMmjPINTXF0YErc0Rpsf65KMYgRdigjvxXFqTBOPxNyWe1bYKVEghTjPe60QxbRCA=="
-  },
-  "layers": {
-    "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
-    "sha256": "0098e12809e19550c0fcc5e2454cd9a0f1f709a2899aa61c53c17254ab388d08"
+    "sig": "ImSRFoDd5ycweQ2JcCkqwOZ1jUPGnfK7WfF4dJvlKzyf2/GCgB7gz6Sr1CzSinSsc6srP9HV5AuM0W56i6zfCg=="
   }
 }
