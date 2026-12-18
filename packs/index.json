@@ -403,7 +403,6 @@
               ]
             }
           ],
-          "sig": "/NNbdfgIyUdGQQsIdLjebLdFHGLvCWdo2YoiTKOqzqGAiAo0DIimMJ7kE2kIucXl4CE7XlifRQEnNMQVT2btCQ==",
           "changelog": {
             "ru": [
               "Пересинтез w345_ex («Шпорет је покварен.») по вердикту владельца"
@@ -411,7 +410,8 @@
             "en": [
               "Re-synthesized w345_ex (“Šporet je pokvaren.”) per owner verdict"
             ]
-          }
+          },
+          "sig": "z3vpjGMQ2r50ZvpYgXi7nsDPd3wtFs/3B9V3Z+Pia+UGjVPLA2I7HgKIaDuskk4BFjO7p6NT/ePGomimNMm9AA=="
         },
         {
           "id": "sr-ru-a2-audio-m",
@@ -456,7 +456,7 @@
               ]
             }
           ],
-          "sig": "Mitzwmb30INM+awB4VE0xa0/pmaiieltr2zMvsyPrPMc0RW9svGCBXtmvlTO6fHkFTj3QxvtqDwUiaqP9UhrCA=="
+          "sig": "qIZXW2bPuFW7D5um1OY0h5cKeAEq+zwvkWZJbYNp03jRLRekfnHUVs0fnAqBoC8P7VtcZcNoxZ+noTu7o24bBw=="
         },
         {
           "id": "sr-ru-b1-audio-f",
@@ -994,5 +994,5 @@
       "sig": "WB8oZiAzOTRwIGVwN2mkWzVxRzKuoq6/5EnzkjHPVfL5bpkYD4hxef10lXhh98rqTpoMDvFta+lmJGZbmGCmBw=="
     }
   ],
-  "sig": "hzIfr2VTULk/Yc8u/ELLwB3XEMJ+fcI2E0Y81OzXflC+YLpq3W07AUPYmrlb1uRnId1R6pWz8uAFEWsx4OuVDw=="
+  "sig": "aUOdpS3aAuhp2NsVOUUwwzzn79+ECRIgN2/QXbGA9RQapmzmiPNTI3VidLxV1PbfP4Me3nFVbZFW3WAkj3HKCQ=="
 }
