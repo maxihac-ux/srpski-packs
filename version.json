@@ -1,41 +1,37 @@
 {
-  "version": "2.60.63",
-  "code": 556,
-  "notes": "17.12 (сложность урока): вместо «длины» — пресеты «Лёгкий / Нормальный / Углублённый»: примерно 2, 4 и до 6 заданий на слово; урок растёт с числом новых слов, карточка честно показывает «≈ N заданий · около M мин». «Лёгкий» — только выбор перевода и «вставь слово», без ввода с клавиатуры; «Углублённый» добавляет аудио, диктант и сборку фраз. Кнопка «Настроить сложность урока» — в карточке урока.",
-  "updatedAt": "2026-12-17T21:15:26+00:00",
-  "apkVersion": "2.60.63",
+  "version": "2.60.64",
+  "code": 557,
+  "notes": "20.12 (карточка синхронизации): на устройствах со старым приложением карточка «Синхронизация между устройствами» показывает нейтральный статус «Не настроена» и одну подсказку «доступна после обновления приложения (2.60.63+)» вместо дублированного красного текста; кнопка «Включить синхронизацию» больше не обрезается на узких экранах (360–412 px) и не предлагается, когда включить синхронизацию нельзя.",
+  "updatedAt": "2026-12-20T22:21:13+00:00",
+  "apkVersion": "2.60.64",
   "apkCode": 556,
-  "apkTag": "apk-v2.60.63",
+  "apkTag": "apk-v2.60.64",
   "apk": {
-    "version": "2.60.63",
+    "version": "2.60.64",
     "code": 556,
-    "tag": "apk-v2.60.63",
+    "tag": "apk-v2.60.64",
     "full": {
       "name": "srpski-od-nule.apk",
-      "sha256": "9e71696af8a4bb36299a88e89f972745f39ff71cfb87f8b3b932fe125ce830e0",
-      "size": 281311115
+      "sha256": "7400dfc54b02985d02614aa5c3aa6026bd830baaf7a6270b69753e484de0febb",
+      "size": 281311511
     },
     "core": {
       "name": "srpski-od-nule-core.apk",
-      "sha256": "67b6098e8a78e74662c0ff9453991712dfa78284addf7324a4a5ae07855a164f",
-      "size": 3974692
+      "sha256": "35fc011ae8f523994e86ef0601aa3f09db60b1d8aee08c8315adf59f659a3aa0",
+      "size": 3975088
     },
-    "sig": "OLxL6/9N33CRcdNwZDGJEbMPG91+ByA0DgbZw43Xw5+Fod0ogIhIeaRsWOvHntazjC9aXdDpqOcaUG+0EEv1CQ=="
+    "sig": "QIAIT+DmhZPSoAHlrNpHL9WZkkRvQQQo0u4/q7NBieN9ytjh5SFBBksuyOLnnacj4rp4pBo81hQqO4y1bRaFCw=="
   },
   "apkCore": "srpski-od-nule-core.apk",
   "hotBundle": {
     "enabled": true,
-    "version": "2.60.63",
-    "code": 556,
-    "sha256": "c172536a7455970d0c855e810a0fce55d63b35dd2181a2c69499d73c072e331b",
-    "size": 8656059,
+    "version": "2.60.64",
+    "code": 557,
+    "sha256": "96b39e95c70a0462b2644419654c0c3d728c59e9abea0b10f50d7cc06e60e10f",
+    "size": 8656454,
     "files": 102,
-    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-556.zip",
+    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-557.zip",
     "minApkCode": 553,
-    "sig": "ImSRFoDd5ycweQ2JcCkqwOZ1jUPGnfK7WfF4dJvlKzyf2/GCgB7gz6Sr1CzSinSsc6srP9HV5AuM0W56i6zfCg=="
-  },
-  "layers": {
-    "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
-    "sha256": "c9bf059663f3f908fbe228c1c6d5876b47da41516eae643d68a6e8ce18e07730"
+    "sig": "ogrlVkJsZzEt4xNVn5XjRdiVp6yBLxRP5nKKrHvA8ml4pxkXV3alvemhRbREslWEaVF6kw+Bhf9guwgbaovSDQ=="
   }
 }
