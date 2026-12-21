@@ -1,6 +1,6 @@
 {
   "indexVersion": 2,
-  "generatedAt": "2026-12-17T04:24:03+00:00",
+  "generatedAt": "2026-12-21T05:05:37Z",
   "pairs": [
     {
       "native": "ru",
@@ -80,41 +80,19 @@
             "sr-ru-base"
           ],
           "title": "Сербский — уровень A1",
-          "version": "2.0.14",
+          "version": "2.0.15",
           "requiresCoreApi": 1,
-          "size": 1469790,
-          "sha256": "860333656b82362afa62b7c3b46b6714639a899c7e8a04c923fcfea30fcb51fb",
+          "size": 1688084,
+          "sha256": "9901142c45abf29b986ed46df25621098b8bdcb18711602ebdf2ad00bfddc97c",
           "channel": "stable",
-          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.8/sr-ru-a1-2.0.14.zip",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.10/sr-ru-a1-2.0.15.zip",
           "words": 569,
-          "notes": "Подсказки: 181, дубли разведены — сняты t-baz-8 и t-baz-11, переписаны 12 подсказок, новая t-vrb-use-14 (w757 «разумевати»), правки t-gre-use-1 («лаку ноћ») и t-tim-mistake-3 («са́та»); остальные файлы — как в 2.0.13",
+          "notes": "Формы прилагательных A1: согласование по роду и числу (этап 2b, блок adjectives confirmed); остальные файлы — как в 2.0.14",
           "mirrors": [
-            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.14.zip"
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.15.zip"
           ],
-          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.14.files.json",
-          "filesManifestSha256": "a95bb8ad8dd3514720dfb457513cb0d2d90af941aaa792a55d0f46dff4d86304",
-          "deltas": [
-            {
-              "from": "2.0.13",
-              "to": "2.0.14",
-              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.13-to-2.0.14.delta.zip",
-              "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.13-to-2.0.14.delta.zip"
-              ],
-              "size": 77243,
-              "sha256": "c95444195753b873fb48740013b3b31f912868dac25d16a5a0051dac7ddbe1b2"
-            },
-            {
-              "from": "2.0.12",
-              "to": "2.0.14",
-              "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.12-to-2.0.14.delta.zip",
-              "mirrors": [
-                "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.12-to-2.0.14.delta.zip"
-              ],
-              "size": 77243,
-              "sha256": "67b16c3a329595f5445d13f18a25ec55cf6c888380ad728ac319ae081ec98467"
-            }
-          ],
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.15.files.json",
+          "filesManifestSha256": "bfa0f37b49c3de68495439a55075760383d6a10a7f20cccdeac8338e8008853c",
           "sig": "Yn+22e13R1v3uCPWf4B4ZYl3r2gxs18DafW0P2vSEV5OaqDDWyH1QEphhWgVdl+HoL81fPRjVKfFJCtgNS5wCA=="
         },
         {
