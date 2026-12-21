@@ -93,7 +93,7 @@
           ],
           "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.15.files.json",
           "filesManifestSha256": "bfa0f37b49c3de68495439a55075760383d6a10a7f20cccdeac8338e8008853c",
-          "sig": "Yn+22e13R1v3uCPWf4B4ZYl3r2gxs18DafW0P2vSEV5OaqDDWyH1QEphhWgVdl+HoL81fPRjVKfFJCtgNS5wCA=="
+          "sig": "oEZb76TY6Rvjz+2FoxSfpZCtpZRsmDC3o1eJQUk3CZlTrHbtpeV6bZFFN+nhH2LxwIm8pmCafulpw4grlV17Bg=="
         },
         {
           "id": "sr-ru-a2",
@@ -972,5 +972,5 @@
       "sig": "WB8oZiAzOTRwIGVwN2mkWzVxRzKuoq6/5EnzkjHPVfL5bpkYD4hxef10lXhh98rqTpoMDvFta+lmJGZbmGCmBw=="
     }
   ],
-  "sig": "aUOdpS3aAuhp2NsVOUUwwzzn79+ECRIgN2/QXbGA9RQapmzmiPNTI3VidLxV1PbfP4Me3nFVbZFW3WAkj3HKCQ=="
+  "sig": "s7nCRUEWLrSpaoJL767qJgW5AsL4drPmLZMllK+E2GsuG/k0yo6AaHaMS9rSHvWzzQ3DTEDicRqI4o3CzvlbBw=="
 }
