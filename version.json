@@ -3,39 +3,35 @@
   "code": 557,
   "notes": "20.12 (карточка синхронизации): на устройствах со старым приложением карточка «Синхронизация между устройствами» показывает нейтральный статус «Не настроена» и одну подсказку «доступна после обновления приложения (2.60.63+)» вместо дублированного красного текста; кнопка «Включить синхронизацию» больше не обрезается на узких экранах (360–412 px) и не предлагается, когда включить синхронизацию нельзя.",
   "updatedAt": "2026-12-20T22:21:13+00:00",
-  "apkVersion": "2.60.64",
+  "apkVersion": "2.60.63",
   "apkCode": 556,
   "apkTag": "apk-v2.60.64",
   "apk": {
-    "version": "2.60.64",
+    "version": "2.60.63",
     "code": 556,
     "tag": "apk-v2.60.64",
     "full": {
       "name": "srpski-od-nule.apk",
-      "sha256": "7400dfc54b02985d02614aa5c3aa6026bd830baaf7a6270b69753e484de0febb",
-      "size": 281311511
+      "sha256": "1a5dc3d106718f1dc1f62ccea15336d81cabeb2d6c21a0980d41ce8691fe4c5a",
+      "size": 281311851
     },
     "core": {
       "name": "srpski-od-nule-core.apk",
-      "sha256": "35fc011ae8f523994e86ef0601aa3f09db60b1d8aee08c8315adf59f659a3aa0",
-      "size": 3975088
+      "sha256": "3e166baa040a4760ad3dfa2a997c6b5dc258a098407e0169fea55b29a84cc4f8",
+      "size": 3975432
     },
-    "sig": "QIAIT+DmhZPSoAHlrNpHL9WZkkRvQQQo0u4/q7NBieN9ytjh5SFBBksuyOLnnacj4rp4pBo81hQqO4y1bRaFCw=="
+    "sig": "dFwds3S8DWmxRrM/aAuUcpfrMT1WrGimm80m38dS90Ad2BmXpNavxiQiSFSFbFu3UwT0I6K2ERoG4Cjd7ToPAg=="
   },
   "apkCore": "srpski-od-nule-core.apk",
   "hotBundle": {
     "enabled": true,
     "version": "2.60.64",
     "code": 557,
-    "sha256": "96b39e95c70a0462b2644419654c0c3d728c59e9abea0b10f50d7cc06e60e10f",
-    "size": 8656454,
+    "sha256": "4a82765acac190e279692ecfefd468a2f63794563d2314ab138ea7019ceaba2a",
+    "size": 8656769,
     "files": 102,
-    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-557.zip",
+    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-557-r2.zip",
     "minApkCode": 553,
-    "sig": "ogrlVkJsZzEt4xNVn5XjRdiVp6yBLxRP5nKKrHvA8ml4pxkXV3alvemhRbREslWEaVF6kw+Bhf9guwgbaovSDQ=="
-  },
-  "layers": {
-    "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
-    "sha256": "eef00cb69d94a176ed16b5fab9c5fbc260126b5790ff83f9707f4f3e69f80f12"
+    "sig": "kKR48kqpkLGImvWHMXEC9g2Rk0DQI7IPCbtK4EElPJHlwekca6c3bU0VcDQw01fcdX8pzdSV9py3Fox+32mCBg=="
   }
 }
