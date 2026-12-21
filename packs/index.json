@@ -1,6 +1,6 @@
 {
   "indexVersion": 2,
-  "generatedAt": "2026-12-21T05:05:37Z",
+  "generatedAt": "2026-12-21T23:05:04Z",
   "pairs": [
     {
       "native": "ru",
@@ -80,19 +80,19 @@
             "sr-ru-base"
           ],
           "title": "Сербский — уровень A1",
-          "version": "2.0.15",
+          "version": "2.0.16",
           "requiresCoreApi": 1,
-          "size": 1688084,
-          "sha256": "9901142c45abf29b986ed46df25621098b8bdcb18711602ebdf2ad00bfddc97c",
+          "size": 1711250,
+          "sha256": "756d070f7b1a2f591eb32233a724318ec90c5452c8d0d4be466f068d018848a7",
           "channel": "stable",
-          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.10/sr-ru-a1-2.0.15.zip",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.11/sr-ru-a1-2.0.16.zip",
           "words": 569,
-          "notes": "Формы прилагательных A1: согласование по роду и числу (этап 2b, блок adjectives confirmed); остальные файлы — как в 2.0.14",
+          "notes": "Личные местоимения подтверждены целиком (sg-таблицы с тобом; ми/ви/они — pl.*); модули «Отрицание» (18 пар, слитное отрицание) и «Вопросы» (44 пары) — confirmed; остальные данные — как в 2.0.15",
           "mirrors": [
-            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.15.zip"
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.16.zip"
           ],
-          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.15.files.json",
-          "filesManifestSha256": "bfa0f37b49c3de68495439a55075760383d6a10a7f20cccdeac8338e8008853c",
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.16.files.json",
+          "filesManifestSha256": "db6119c99a326f1504e86306f1345bbc4b0aae397adf6809178c3621bfab1b5d",
           "sig": "oEZb76TY6Rvjz+2FoxSfpZCtpZRsmDC3o1eJQUk3CZlTrHbtpeV6bZFFN+nhH2LxwIm8pmCafulpw4grlV17Bg=="
         },
         {
