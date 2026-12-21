@@ -1,41 +1,37 @@
 {
-  "version": "2.60.64",
-  "code": 557,
-  "notes": "20.12 (карточка синхронизации): на устройствах со старым приложением карточка «Синхронизация между устройствами» показывает нейтральный статус «Не настроена» и одну подсказку «доступна после обновления приложения (2.60.63+)» вместо дублированного красного текста; кнопка «Включить синхронизацию» больше не обрезается на узких экранах (360–412 px) и не предлагается, когда включить синхронизацию нельзя.",
-  "updatedAt": "2026-12-20T22:21:13+00:00",
+  "version": "2.60.65",
+  "code": 558,
+  "notes": "21.12 (грамматика): урок с блоком «только Грамматика» больше не пустой — задания собираются по словам урока, а кнопки шагов переименованы в «Дальше/Итоги» так, что «Итоги» появляется только на последнем верном шаге. У местоимений вместо служебных меток падежа — понятные вопросы («кого? чего? (мн. ч.)»), у прилагательных — подпись рода, числа и падежа («муж. р., ед. ч. (им. п.)»), в режиме ввода видно, какое слово загадано («важан · важный»). Чипы «Состава урока» зеленеют сразу после загрузки пакета, а «Отрицание» и «Вопросы» не показывают заданий, где ответ совпадает с вопросом.",
+  "updatedAt": "2026-12-21T21:23:53+00:00",
   "apkVersion": "2.60.63",
   "apkCode": 556,
-  "apkTag": "apk-v2.60.64",
+  "apkTag": "apk-v2.60.65",
   "apk": {
     "version": "2.60.63",
     "code": 556,
-    "tag": "apk-v2.60.64",
+    "tag": "apk-v2.60.65",
     "full": {
       "name": "srpski-od-nule.apk",
-      "sha256": "1a5dc3d106718f1dc1f62ccea15336d81cabeb2d6c21a0980d41ce8691fe4c5a",
-      "size": 281311851
+      "sha256": "c631ebe574595219c07bf12d84f55d4dfc04393d4b7129dec06e7db0a4be90a8",
+      "size": 281314055
     },
     "core": {
       "name": "srpski-od-nule-core.apk",
-      "sha256": "3e166baa040a4760ad3dfa2a997c6b5dc258a098407e0169fea55b29a84cc4f8",
-      "size": 3975432
+      "sha256": "ed9d3a4f03fbfa5985eb8dbd9ba528eb5846d2299799024a1a30d25e27c1395f",
+      "size": 3977632
     },
-    "sig": "dFwds3S8DWmxRrM/aAuUcpfrMT1WrGimm80m38dS90Ad2BmXpNavxiQiSFSFbFu3UwT0I6K2ERoG4Cjd7ToPAg=="
+    "sig": "GJol6ub0RjkHdvAJNq7I1AbK4necvpuqg0K7zoU13Fm+YzPiCz6enS9iRg4hjsZ/JYfsb3xj5armOcCnkWXNBQ=="
   },
   "apkCore": "srpski-od-nule-core.apk",
   "hotBundle": {
     "enabled": true,
-    "version": "2.60.64",
-    "code": 557,
-    "sha256": "4a82765acac190e279692ecfefd468a2f63794563d2314ab138ea7019ceaba2a",
-    "size": 8656769,
+    "version": "2.60.65",
+    "code": 558,
+    "sha256": "e0fe55b99a64f17ace296173fbf36b48d180d4abf456433c624b5f3141b46cdd",
+    "size": 8659015,
     "files": 102,
-    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-557-r2.zip",
+    "url": "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/webbundle/web-bundle-558.zip",
     "minApkCode": 553,
-    "sig": "kKR48kqpkLGImvWHMXEC9g2Rk0DQI7IPCbtK4EElPJHlwekca6c3bU0VcDQw01fcdX8pzdSV9py3Fox+32mCBg=="
-  },
-  "layers": {
-    "url": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/layers/index.json",
-    "sha256": "b063277f3e5c6a34a26c8e0358473e08e716c951bc3c1f9fbf65c02970977232"
+    "sig": "/Li3KTMUqfNszlRNaLnKEx2DwyKmrWryuk1HG9YqgXotAIs/hP8aqXbSYBBfv9ek8YcLBJR5hB2aa6rA+WwXBw=="
   }
 }
