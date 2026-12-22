@@ -1,6 +1,6 @@
 {
   "indexVersion": 2,
-  "generatedAt": "2026-12-21T23:05:04Z",
+  "generatedAt": "2026-12-22T03:06:09Z",
   "pairs": [
     {
       "native": "ru",
@@ -80,19 +80,19 @@
             "sr-ru-base"
           ],
           "title": "Сербский — уровень A1",
-          "version": "2.0.16",
+          "version": "2.0.17",
           "requiresCoreApi": 1,
-          "size": 1711250,
-          "sha256": "756d070f7b1a2f591eb32233a724318ec90c5452c8d0d4be466f068d018848a7",
+          "size": 1711215,
+          "sha256": "6f51525b4920d31e2cefa5015fe3bdd6428b5da91e316bfd8845f4dcbf230cb9",
           "channel": "stable",
-          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.11/sr-ru-a1-2.0.16.zip",
+          "url": "https://github.com/maxihac-ux/srpski-packs/releases/download/pack-sr-ru-v2.2.12/sr-ru-a1-2.0.17.zip",
           "words": 569,
-          "notes": "Личные местоимения подтверждены целиком (sg-таблицы с тобом; ми/ви/они — pl.*); модули «Отрицание» (18 пар, слитное отрицание) и «Вопросы» (44 пары) — confirmed; остальные данные — как в 2.0.15",
+          "notes": "Исправлены 4 пары вопросов: q23 «Чујеш ли ме?» (инверсия, энклитика после «ли»), q32 «Да ли ми помажеш?», q41 «Куда идеш?» (без «после посла»), q44 «Можемо видети мени.» (один глагол с вопросом); остальные данные — как в 2.0.16",
           "mirrors": [
-            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.16.zip"
+            "https://cdn.jsdelivr.net/gh/maxihac-ux/srpski-packs@main/packs/sr-ru-a1-2.0.17.zip"
           ],
-          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.16.files.json",
-          "filesManifestSha256": "db6119c99a326f1504e86306f1345bbc4b0aae397adf6809178c3621bfab1b5d",
+          "filesManifestUrl": "https://raw.githubusercontent.com/maxihac-ux/srpski-packs/main/packs/sr-ru-a1-2.0.17.files.json",
+          "filesManifestSha256": "987a9b0affd99c47fa9bd87a5738ae5eff9f5040cca8d9de82a56a3362f05173",
           "sig": "5YdxhY5S0PYJb6Noax/DMjP3qSy5EISUanR3XNCqf+OIs947bwgo2jXCzYM14dcX9yj026C5zY/e1A88w/eNCw=="
         },
         {
